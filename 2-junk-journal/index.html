@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Daizy Somaiya, interior and space designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Just+Me+Again+Down+Here&family=Nanum+Pen+Script&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* palette, sampled from her portfolio */
+  --page:#f1eee3; --olive:#c9c9b0; --ink:#363636; --olive-text:#8b8e60; --brick:#82665b;
+  --blue:#b6c7cd; --butter:#eaddb4; --red:#991717; --green:#b0bf8c; --pink:#e4cec4;
+  /* one type scale */
+  --f1:14px; --f2:17px; --f3:24px; --f4:40px; --f5:clamp(56px,7vw,88px); --f6:clamp(60px,16vw,224px);
+  /* one spacing scale */
+  --s1:4px; --s2:8px; --s3:16px; --s4:24px; --s5:48px; --s6:96px; --s7:160px;
+  --text:"Nunito",system-ui,sans-serif;
+  --typed:"Courier Prime","Courier New",monospace;
+  --title:"Just Me Again Down Here",cursive;
+  --hand:"Nanum Pen Script",cursive;
+  --line:32px;
+  --shadow:0 1px 2px rgba(54,54,54,.28);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font-family:var(--text);font-size:var(--f2);line-height:1.5}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--red)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+p{margin:0}
+h1,h2,h3{margin:0;font-weight:400}
+ul,ol{margin:0;padding:0;list-style:none}
+figure{margin:0}
+button{font:inherit;color:inherit;background:none;border:0;padding:0}
+
+.wrap{max-width:1248px;margin-inline:auto;padding-inline:var(--s4)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--s4);align-items:start}
+.grid > *{grid-column:var(--c,1/-1);margin-top:var(--mt,0)}
+
+/* nav: plain typed row, never part of the collage */
+.nav{position:sticky;top:0;z-index:20;background:var(--page);border-bottom:1px solid var(--ink)}
+.nav .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s4);padding-block:var(--s3)}
+.nav,.nav a{font-size:var(--f1);font-weight:600;text-decoration:none}
+.nav ul{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4)}
+.nav a{display:inline-block;padding-block:var(--s2)}
+.nav a:hover{text-decoration:underline}
+.nav .name{font-weight:700}
+
+/* spread */
+.spread{padding-block:var(--s6);scroll-margin-top:72px}
+.title{font-family:var(--title);font-size:var(--f5);line-height:1.1;text-transform:uppercase;letter-spacing:.02em;padding-block:.1em}
+.typed-s{font-size:var(--f1);line-height:1.5}
+.muted{color:var(--brick)}
+.hand{font-family:var(--hand);font-size:var(--f3);line-height:1.1;color:var(--red)}
+.hand.ink{color:var(--ink)}
+.measure{max-width:52ch}
+.stack > * + *{margin-top:var(--s3)}
+
+/* taped photo: the one photo treatment */
+.ph{position:relative}
+.ph-in{position:relative;transition:transform .2s ease}
+.ph-in img{width:100%;box-shadow:var(--shadow)}
+.tl .ph-in{transform:rotate(-1.2deg)}
+.tr .ph-in{transform:rotate(1.2deg)}
+.ph:hover .ph-in{transform:rotate(0) translateY(-2px)}
+.tape{position:absolute;z-index:2;top:-11px;left:50%;width:72px;height:22px;margin-left:-36px;background:var(--butter);opacity:.92;box-shadow:var(--shadow)}
+.tape.l{left:22%}
+.tape.r{left:78%}
+.ph figcaption{margin-top:var(--s3)}
+.tag{font-size:var(--f1);line-height:1.55}
+.tag b{font-weight:700}
+.tag .no{display:inline-block;min-width:3ch;margin-right:1ch}
+.ph .hand{margin-top:var(--s2)}
+.native{max-width:var(--max,100%)}
+.sketch{mix-blend-mode:darken}
+.sketch-paper{position:relative;background:#f0f0e5;box-shadow:var(--shadow)}
+.sketch-paper img{width:100%}
+
+/* sticky note */
+.sticky{background:var(--pink);box-shadow:var(--shadow);padding:var(--s4);font-family:var(--hand);font-size:var(--f3);line-height:1.1;color:var(--ink);transform:rotate(1.3deg)}
+.sticky.tl{transform:rotate(-1.3deg)}
+.sticky.green{background:var(--green)}
+
+/* lined note */
+.lined{position:relative;background-color:var(--butter);background-image:linear-gradient(90deg,transparent 39px,var(--red) 39px,var(--red) 40px,transparent 40px),linear-gradient(transparent calc(var(--line) - 1px),var(--blue) calc(var(--line) - 1px));background-size:100% 100%,100% var(--line);box-shadow:var(--shadow);padding:var(--line) var(--s4) var(--line) 56px;line-height:var(--line)}
+.lined p,.lined li,.lined td,.lined th{line-height:var(--line)}
+.lined .hand{line-height:var(--line)}
+
+/* doodles: one pen */
+.doodle{fill:none;stroke:var(--red);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.arrow{display:block;width:72px;height:44px}
+
+/* 1 opening */
+#home{padding-top:var(--s4)}
+.name-big{font-family:var(--title);font-size:var(--f6);line-height:1;text-transform:uppercase;letter-spacing:.01em;padding-block:.08em;margin-left:-.03em}
+.home-note{display:flex;align-items:flex-start;gap:var(--s2)}
+.home-photo .sticky{position:absolute;z-index:3;right:calc(-1 * var(--s3));bottom:var(--s5);width:200px}
+.home-sketch{margin-top:var(--s5)}
+.home-note{margin-top:var(--s3)}
+
+/* 2 about */
+.about-fig{position:relative;aspect-ratio:700/600}
+.about-photo{position:absolute;left:2.857%;top:6.667%;width:50%}
+.about-photo img{width:100%;box-shadow:var(--shadow)}
+.about-star{position:absolute;left:47.1%;top:-3.3%;width:24.3%}
+.cas-label{position:absolute;left:63.6%;top:63.3%;width:30%;height:7.5%;display:flex;align-items:center;justify-content:center;font-size:var(--f1);font-weight:700;white-space:nowrap}
+.about-fig .tape{top:4.9%;left:9%;width:11%;height:auto;aspect-ratio:72/22;margin:0}
+.about-note{position:absolute;left:57.1%;top:55%;width:42.9%;height:45%;padding:0}
+.about-fig svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.pen{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pen.red{stroke:var(--red)}
+.reel{transform-box:fill-box;transform-origin:center}
+.playing .reel{animation:spin 7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.player{display:flex;justify-content:flex-end;align-items:baseline;flex-wrap:wrap;gap:var(--s2) var(--s3);margin-top:var(--s2)}
+.playbtn{font-size:var(--f1);font-weight:700;line-height:1.55;border:1px solid var(--ink);background:var(--page);padding:var(--s1) var(--s3);min-width:8ch;box-shadow:var(--shadow)}
+.playbtn:hover{background:var(--butter)}
+.playbtn:active{transform:translateY(1px)}
+.playbtn[aria-pressed="true"]{background:var(--ink);color:var(--page)}
+.textbtn{font-size:var(--f1);text-decoration:underline;text-underline-offset:3px;padding-block:var(--s2)}
+.textbtn:hover{color:var(--red)}
+.textbtn[aria-pressed="true"]{font-weight:700;text-decoration:none}
+.about-cap{position:absolute;left:2.857%;top:83%;width:50%}
+.about .a-fig{grid-row:1}
+.about .a-text{grid-row:1}
+
+/* the desk: the one place the grid lets go */
+main{overflow-x:clip}
+.desk{overflow:hidden;background:var(--olive);margin-top:var(--s6);padding-block:var(--s6)}
+.desk-in{position:relative;max-width:1200px;margin-inline:auto;height:740px}
+.scrap{position:absolute;left:var(--x);top:var(--y);width:var(--w);transform:rotate(var(--r,0deg));transition:transform .2s ease}
+.scrap:hover{transform:rotate(var(--r,0deg)) translateY(-2px)}
+.slip,.typedslip,.cas-label,.receipt{font-family:var(--typed)}
+.paper{background:var(--page);box-shadow:var(--shadow);padding:var(--s4)}
+.scrap .tape{top:-11px}
+.scrap img{width:100%}
+.scrap.photo img{box-shadow:var(--shadow)}
+.scrap.photo .hand{margin-top:var(--s2);color:var(--ink)}
+.instant{padding:12px 12px var(--s2)}
+.instant .hand{color:var(--ink);margin-top:var(--s2);text-align:center}
+.slip dl{margin:0;font-size:var(--f1);line-height:1.55}
+.slip .row{display:flex;gap:var(--s3);padding-block:var(--s1);border-bottom:1px solid var(--olive)}
+.slip dt{flex:0 0 6ch;color:var(--brick)}
+.slip dd{margin:0}
+.slip .hand{margin-top:var(--s3)}
+.circled{position:relative;display:inline-block}
+.circled svg{position:absolute;left:-10px;top:-6px;width:calc(100% + 20px);height:calc(100% + 12px)}
+.tick{display:inline-block;width:20px;height:16px;margin-left:var(--s2);vertical-align:baseline}
+.todo li{font-family:var(--hand);font-size:var(--f3);line-height:var(--line);color:var(--ink)}
+
+/* 3 projects */
+.switch{display:flex;gap:var(--s3);align-items:baseline;font-size:var(--f1)}
+.textbtn{font-weight:600}
+.head-row{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:var(--s3) var(--s5);margin-bottom:var(--s6)}
+.field{row-gap:var(--s6)}
+[hidden]{display:none !important}
+.card table{border-collapse:collapse;width:100%;font-size:var(--f2)}
+.card th,.card td{text-align:left;font-weight:400;padding:0 var(--s3) 0 0;vertical-align:middle}
+.card tbody td{height:calc(var(--line) * 2)}
+.card td.th{width:88px}
+.card td.th img{width:72px;height:48px;object-fit:cover;box-shadow:var(--shadow)}
+.card th{font-size:var(--f1);color:var(--brick)}
+.card td.n,.card th.n{width:5ch}
+.card td.yr,.card th.yr{white-space:nowrap}
+.card caption{text-align:left;font-weight:700;line-height:var(--line)}
+.stamp{color:var(--red);font-weight:700}
+
+/* 4 beyond */
+.beyond{row-gap:var(--s6)}
+.sketch-note{display:flex;flex-direction:column;gap:var(--s2);align-self:center}
+
+/* 5 ideas */
+.ideas{row-gap:var(--s5)}
+.ideas-note ol{counter-reset:i}
+.ideas-note li{counter-increment:i;position:relative}
+.ideas-note li b::before{content:counter(i) ". "}
+.side{display:grid;gap:var(--s5)}
+.side .ph{max-width:var(--max,100%)}
+.side .arrow{position:absolute;top:28%;z-index:3}
+.side.left .arrow{right:-56px;transform:scaleX(-1)}
+.side.right .arrow{left:-56px}
+.swatches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--s3);align-items:start}
+.sw-wrap{margin-top:var(--s5)}
+.swatches img{width:100%;box-shadow:var(--shadow)}
+.swatches .hand{margin-top:var(--s2)}
+
+/* 6 gallery strip */
+.wall{padding-block:var(--s6)}
+.strip{overflow-x:auto;overscroll-behavior-x:contain;padding-bottom:var(--s4);margin-top:var(--s5)}
+.strip ol{display:flex;gap:var(--s4);width:max-content;padding:var(--s4) var(--s4) 0;border-top:1px solid var(--ink);margin-top:11px}
+.strip li{position:relative;width:min-content}
+.strip img{height:300px;width:auto;max-width:none}
+.strip .tape{width:48px;margin-left:-24px;top:calc(-11px - var(--s4))}
+.strip .tag{margin-top:var(--s2)}
+.wall-foot{display:flex;align-items:center;gap:var(--s2);margin-top:var(--s3)}
+
+/* 7 contact */
+.paint{position:relative;overflow:hidden;background:var(--blue);padding:var(--s6) var(--s4)}
+.paint i{position:absolute;border-radius:50%;filter:blur(56px)}
+.paint i:nth-child(1){background:var(--green);width:46%;height:70%;left:-8%;top:-18%}
+.paint i:nth-child(2){background:var(--pink);width:40%;height:62%;right:-6%;top:-10%}
+.paint i:nth-child(3){background:var(--butter);width:44%;height:60%;left:26%;top:38%}
+.paint i:nth-child(4){background:var(--brick);opacity:.55;width:26%;height:46%;left:-4%;bottom:-16%}
+.paint i:nth-child(5){background:var(--olive);width:34%;height:52%;right:-8%;bottom:-14%}
+.paint-in{position:relative;display:flex;justify-content:center;align-items:flex-start;gap:var(--s5);flex-wrap:wrap}
+.receipt{position:relative;width:100%;max-width:384px;background:var(--page);box-shadow:var(--shadow);padding:var(--s5) var(--s4) var(--s4);font-size:var(--f1);line-height:1.55}
+.receipt::after{content:"";position:absolute;left:0;right:0;top:100%;height:8px;background:linear-gradient(135deg,var(--page) 5.6px,transparent 6px),linear-gradient(225deg,var(--page) 5.6px,transparent 6px);background-size:16px 8px}
+.receipt .mid{text-align:center}
+.receipt h3{font-size:var(--f2);font-weight:700}
+.receipt .cut{border-top:1px dashed var(--ink);margin-block:var(--s3)}
+.receipt dl{margin:0}
+.receipt .row{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s2);padding-block:var(--s1)}
+.receipt .row::before{content:"";order:1;flex:1;border-bottom:1px dotted var(--ink)}
+.receipt dd{order:2}
+.receipt dt,.receipt dd{margin:0}
+.receipt dd{text-align:right}
+.receipt a{display:inline-block;padding-block:var(--s1)}
+.receipt .stamped{display:inline-block;border:2px solid var(--red);color:var(--red);font-weight:700;font-size:var(--f2);padding:var(--s1) var(--s3);margin-top:var(--s3);letter-spacing:.08em;text-transform:uppercase}
+.contact-sticky{width:216px;margin-top:calc(-1 * var(--s5))}
+
+.foot{border-top:1px solid var(--ink);font-size:var(--f1)}
+.foot .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:var(--s2) var(--s4);padding-block:var(--s4)}
+
+@media (max-width:860px){
+  .wrap{padding-inline:var(--s3)}
+  .nav .name{display:none}
+  .nav ul{gap:0 var(--s3)}
+  .spread{padding-block:var(--s5) var(--s6)}
+    .grid{row-gap:var(--s5)}
+  .grid > *{grid-column:1/-1;margin-top:0}
+  .grid > .ph{width:82%;max-width:var(--max,100%)}
+  .grid > .ph:nth-of-type(even){margin-left:auto}
+  .grid > .ph.wide{width:100%}
+  .side{gap:var(--s5)}
+  .side .ph{width:72%}
+  .side.right .ph{margin-left:auto}
+  .side .arrow{display:none}
+  .head-row{margin-bottom:var(--s5)}
+  .about .a-fig,.about .a-text{grid-row:auto}
+  .desk{padding-block:var(--s5)}
+  .desk-in{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:var(--s5) var(--s4);align-items:start;padding-inline:var(--s3)}
+  .scrap{position:relative;left:auto;top:auto;width:auto;max-width:var(--w)}
+  .scrap.span2{grid-column:1/-1;justify-self:center;width:100%}
+  .home-photo .sticky{right:0;bottom:var(--s5);width:170px}
+  .swatches{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .strip img{height:240px}
+  .lined{padding-right:var(--s3)}
+  .contact-sticky{margin-top:0}
+}
+@media (max-width:560px){
+  .opt{display:none}
+  .card table{font-size:var(--f1)}
+  .card td.yr,.card th.yr{white-space:normal}
+  .card td.th{width:64px}
+  .card td.th img{width:52px;height:40px}
+  .lined{padding-left:var(--s5)}
+  .lined{background-size:100% 100%,100% var(--line);background-image:linear-gradient(90deg,transparent 31px,var(--red) 31px,var(--red) 32px,transparent 32px),linear-gradient(transparent calc(var(--line) - 1px),var(--blue) calc(var(--line) - 1px))}
+  .about-note{padding:0}
+}
+@media (prefers-reduced-motion:reduce){
+  .ph-in,.scrap{transition:none}
+  .playing .reel{animation:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="arrow" viewBox="0 0 72 44"><path d="M3 9 C 22 3, 47 8, 64 33"/><path d="M52 31 L65 35 L64 20"/></symbol>
+  <symbol id="arrow-down" viewBox="0 0 44 72"><path d="M12 3 C 4 24, 26 40, 22 66"/><path d="M12 56 L22 68 L31 55"/></symbol>
+  <symbol id="star" viewBox="0 0 32 32"><path d="M16 3 L16 29 M4 9 L28 23 M4 23 L28 9"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="name" href="#home">Daizy Somaiya</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#studio">Studio Projects</a></li>
+        <li><a href="#beyond">Beyond Studio</a></li>
+        <li><a href="#ideas">Ideas</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- 1 OPENING -->
+<section class="spread" id="home">
+  <div class="wrap">
+    <h1 class="name-big">Daizy Somaiya</h1>
+    <div class="grid" style="margin-top:var(--s4)">
+      <div style="--c:1/6">
+        <div class="stack">
+          <p><b>Interior and space designer, Ahmedabad.</b></p>
+          <p class="measure">Good design, I believe, is something you feel before you can explain it.</p>
+          <p class="typed-s muted">B. Design in Environment &amp; Space Design, GLS Institute of Design.</p>
+        </div>
+        <div class="sketch-paper home-sketch"><span class="tape l"></span><img src="../assets/sketch-arched-window-room.png" width="1228" height="665" alt="Pencil and wash sketch by Daizy of a room with a tall arched window, a chandelier and three dining chairs"></div>
+        <div class="home-note">
+          <p class="hand">my sketch. Who &amp; What? keep going down</p>
+          <svg class="doodle arrow" style="width:44px;height:72px;flex:none" aria-hidden="true"><use href="#arrow-down"/></svg>
+        </div>
+      </div>
+      <figure class="ph tr wide home-photo" style="--c:6/13">
+        <div class="ph-in"><span class="tape l"></span><img src="../assets/karkhana-render-pink-sandstone.jpg" width="1600" height="804" alt="Render from Karkhana, pink sandstone fluted plinths with glass tops in raking window light"></div>
+        <p class="sticky tl">selected works, 2024 to 2026</p>
+        <figcaption>
+          <p class="tag"><b><span class="no">02</span>Karkhana</b></p>
+          <p class="tag muted">Custom pink sandstone plinths, retail store for Ensemble.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 2 ABOUT -->
+<section class="spread about" id="about" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="grid">
+      <div class="a-text" style="--c:8/13">
+        <h2 class="title">About</h2>
+        <div class="stack measure" style="margin-top:var(--s4)">
+          <p>I'm Daizy Somaiya, a recent design graduate in Environment &amp; Space Design from GLS Institute of Design.</p>
+          <p>I design around people; spaces that are functional, personal, and settle into a home over time. I learn from every space I step into and bring that curiosity into everything I work on.</p>
+          <p>I'm very much interested in exploring the art x design bridge. I like visiting galleries, libraries and spending quiet time there observing or doing my silly little sketching.</p>
+        </div>
+      </div>
+      <div class="a-fig" style="--c:1/8">
+        <div class="about-fig" id="player">
+          <div class="about-photo">
+            <img src="../assets/portrait-daizy-bw-laughing-clean.jpg" width="352" height="446" alt="Black and white photo of Daizy laughing in a pillared arcade, a scarf in her hair and a bag on her shoulder">
+          </div>
+          <img class="about-star" src="../assets/sketch-star-green-alpha.png" width="511" height="531" alt="Her hand scribbled green star">
+          <span class="tape" aria-hidden="true"></span>
+          <div class="lined about-note" aria-hidden="true"></div>
+          <p class="hand about-cap">what goes around, comes around.</p>
+          <svg viewBox="0 0 700 600" role="img" aria-label="Line drawing of headphones on her head, wired to a cassette player on a lined note">
+            <!-- headphones: one arc, two cups -->
+            <path class="pen red" d="M238 222 C 231 126, 335 124, 330 221"/>
+            <path class="pen red" d="M236 210 C 225 212, 224 246, 236 248 C 248 249, 248 211, 236 210 Z"/>
+            <path class="pen red" d="M332 209 C 321 211, 321 246, 333 248 C 345 248, 344 210, 332 209 Z"/>
+            <!-- wire -->
+            <path class="pen red" d="M334 248 C 340 302, 400 320, 452 292 C 500 266, 512 216, 482 210 C 456 206, 452 258, 506 272 C 566 288, 632 282, 640 364"/>
+            <!-- cassette player -->
+            <path class="pen" d="M438 366 L662 364 C 671 364, 675 368, 675 377 L676 513 C 676 522, 672 526, 663 526 L437 527 C 428 527, 425 523, 425 514 L424 378 C 424 369, 428 366, 438 366 Z"/>
+            <path class="pen" d="M445 381 L655 380 L655 425 L445 426 Z"/>
+            <path class="pen" d="M498 440 L602 440 C 608 440, 610 443, 610 448 L610 487 C 610 492, 607 495, 602 495 L498 495 C 492 495, 490 492, 490 487 L490 448 C 490 443, 493 440, 498 440 Z"/>
+            <g class="reel"><circle class="pen" cx="522" cy="467" r="17"/><circle class="pen" cx="522" cy="467" r="5"/><path class="pen" d="M522.0 459.0 L522.0 454.0 M515.1 471.0 L510.7 473.5 M528.9 471.0 L533.3 473.5"/></g>
+            <g class="reel"><circle class="pen" cx="578" cy="467" r="17"/><circle class="pen" cx="578" cy="467" r="5"/><path class="pen" d="M578.0 459.0 L578.0 454.0 M571.1 471.0 L566.7 473.5 M584.9 471.0 L589.3 473.5"/></g>
+            <path class="pen" d="M541 462 L559 462 M541 472 L559 472"/>
+            <path class="pen" d="M478 526 L494 506 L606 506 L622 526"/>
+            <path class="pen" d="M520 516 L520 516.5 M550 516 L550 516.5 M580 516 L580 516.5"/>
+            <path class="pen" d="M438 378 L438 378.5 M662 377 L662 377.5 M438 514 L438 514.5 M662 513 L662 513.5"/>
+          </svg>
+          <span class="cas-label">side A<span class="opt">, 90s rock</span></span>
+        </div>
+        <div class="player">
+          <span class="hand">a mixtape for looking around</span>
+          <span class="typed-s" id="play-state" aria-live="polite">Stopped.</span>
+          <button class="playbtn" id="play" type="button" aria-pressed="false">Play</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="desk" aria-label="Other stuff I'm into, laid out on a desk">
+    <div class="desk-in">
+      <div class="scrap lined span2" style="--x:2%;--y:4%;--w:290px;--r:-2deg">
+        <span class="tape l"></span><span class="tape r"></span>
+        <p><b>Other stuff I'm into</b></p>
+        <ul class="todo">
+          <li>Crocheting<svg class="doodle tick" viewBox="0 0 20 16" aria-hidden="true"><path d="M2 9 L7 14 L18 2"/></svg></li>
+          <li>Reading</li>
+          <li>Health</li>
+          <li>Photography</li>
+          <li>Pixar Movies</li>
+          <li>Junk Journaling<svg class="doodle tick" viewBox="0 0 20 16" aria-hidden="true"><path d="M2 9 L7 14 L18 2"/></svg></li>
+          <li>Sketching</li>
+          <li>90s Rock Music :]</li>
+        </ul>
+      </div>
+      <div class="scrap paper typedslip span2" style="--x:31%;--y:3%;--w:340px;--r:1.5deg">
+        <p>This is a small p.o.v. of my life; the places I travel to for art, the sites I've worked on, and the little things I make in between.</p>
+      </div>
+      <div class="scrap photo" style="--x:64%;--y:5%;--w:190px;--r:3deg">
+        <img src="../assets/portrait-sticky-note-todo-list.jpg" width="214" height="257" loading="lazy" alt="Her lined sticky note, hand lettered: it's just me and my silly little to do list against the world">
+      </div>
+      <div class="scrap paper instant" style="--x:83%;--y:12%;--w:200px;--r:-2.5deg">
+        <img src="../assets/make-crochet-turtle.jpg" width="250" height="250" loading="lazy" alt="A small crochet turtle held in a hand over a plant">
+        <p class="hand">Crocheting</p>
+      </div>
+      <div class="scrap paper slip span2" style="--x:30%;--y:35%;--w:320px;--r:-1deg">
+        <dl>
+          <div class="row"><dt>Degree</dt><dd>B. Design in Environment &amp; Space Design</dd></div>
+          <div class="row"><dt>Where</dt><dd>GLS Institute of Design</dd></div>
+          <div class="row"><dt>When</dt><dd>2022 to 2026</dd></div>
+        </dl>
+        <p class="hand">recent design graduate</p>
+      </div>
+      <div class="scrap paper slip span2" style="--x:56%;--y:51%;--w:320px;--r:2deg">
+        <dl>
+          <div class="row"><dt>Role</dt><dd>Interior Design Intern, then Junior Interior Designer</dd></div>
+          <div class="row"><dt>Where</dt><dd><span class="circled">Projects 3.14<svg class="doodle" viewBox="0 0 120 30" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M10 16 C 8 5, 50 1, 90 4 C 118 6, 118 24, 92 27 C 58 30, 6 29, 6 17 C 6 9, 22 5, 36 4"/></svg></span>, Ahmedabad</dd></div>
+          <div class="row"><dt>When</dt><dd>May 2025 to April 2026</dd></div>
+        </dl>
+        <p class="hand">most of what I learned this year happened on site</p>
+      </div>
+      <div class="scrap photo" style="--x:4%;--y:60%;--w:190px;--r:2deg">
+        <img src="../assets/make-sunset-terrace-crochet.jpg" width="288" height="384" loading="lazy" alt="Sunset over a terrace with crochet work in the foreground">
+        <p class="hand">Photography</p>
+      </div>
+      <div class="scrap photo" style="--x:23%;--y:62%;--w:170px;--r:-1.5deg">
+        <img src="../assets/make-painted-plate.jpg" width="294" height="390" loading="lazy" alt="A hand painted scalloped plate with brushes and paints around it">
+        <p class="hand">a plate I painted</p>
+      </div>
+      <div class="scrap paper" style="--x:83%;--y:56%;--w:200px;--r:1.5deg;padding:var(--s2)">
+        <img src="../assets/old-sketch-cocoon-living.png" width="398" height="348" loading="lazy" style="mix-blend-mode:multiply" alt="Line sketch by Daizy of a living room with a sofa, a plant and a lamp">
+        <p class="hand ink">Sketching</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 STUDIO PROJECTS -->
+<section class="spread" id="studio">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="title">Studio Projects</h2>
+      <div class="switch" role="group" aria-label="Project view">
+        <span class="muted">Internship and academic work. View as</span>
+        <button class="textbtn" id="v-field" type="button" aria-pressed="true">Field</button>
+        <button class="textbtn" id="v-list" type="button" aria-pressed="false">List</button>
+      </div>
+    </div>
+
+    <div class="grid field" id="field">
+      <figure class="ph tl wide" style="--c:1/8">
+        <div class="ph-in"><span class="tape l"></span><img src="../assets/hph-render-living-dining.jpg" width="1600" height="838" loading="lazy" alt="Render of the living and dining room of Half Past Home at golden hour, timber beams, walnut table, the sea beyond the glass"></div>
+        <figcaption>
+          <p class="tag"><b><span class="no">01</span>Half Past Home</b></p>
+          <p class="tag muted">Graduation Project. Residence, entire 4 bhk home. 2025 to 2026. Lead Designer, with Projects 3.14.</p>
+          <p class="hand">looks out over the sea in Versova</p>
+        </figcaption>
+      </figure>
+      <figure class="ph tr" style="--c:9/13;--mt:var(--s5)">
+        <div class="ph-in"><span class="tape"></span><img src="../assets/karkhana-render-bw-hero.jpg" width="1421" height="1600" loading="lazy" alt="Black and white render of the Karkhana store, central column, track lights, garment rails and a display table"></div>
+        <figcaption>
+          <p class="tag"><b><span class="no">02</span>Karkhana</b></p>
+          <p class="tag muted">Academic Project. Retail, entire store for Ensemble. 2024.</p>
+          <p class="hand">the brief said "organised messy"</p>
+        </figcaption>
+      </figure>
+
+      <figure class="ph tr" style="--c:1/4;--max:449px">
+        <div class="ph-in"><span class="tape"></span><img src="../assets/tanna-render-double-height-living.jpg" width="449" height="602" loading="lazy" alt="Render of the double height living room of Tanna House with a floral mural and low timber seating"></div>
+        <figcaption>
+          <p class="tag"><b><span class="no">03</span>Tanna House</b></p>
+          <p class="tag muted">Internship Project. Residential. 2025.</p>
+          <p class="hand">planned around how the family moves through the day</p>
+        </figcaption>
+      </figure>
+      <figure class="ph tl" style="--c:5/8;--mt:var(--s6);--max:449px">
+        <div class="ph-in"><span class="tape r"></span><img src="../assets/karnavati-render-canopy-dusk.jpg" width="449" height="602" loading="lazy" alt="Render of a timber walkway canopy among trees at dusk, Karnavati Club"></div>
+        <figcaption>
+          <p class="tag"><b><span class="no">04</span>Karnavati Club</b></p>
+          <p class="tag muted">Internship Project. Hospitality. 2025.</p>
+          <p class="hand">a canopy, the washrooms and a small temple</p>
+        </figcaption>
+      </figure>
+      <figure class="ph tr" style="--c:9/13;--mt:var(--s5);--max:542px">
+        <div class="ph-in"><span class="tape l"></span><img src="../assets/vamvas-render-cabin-section.jpg" width="542" height="338" loading="lazy" alt="Cut away section render of the Vanvas tiny house among pines"></div>
+        <figcaption>
+          <p class="tag"><b><span class="no">05</span>Vanvas</b></p>
+          <p class="tag muted">Tiny House Competition, Volume Zero. Residential. 2024 to 2025.</p>
+          <p class="hand">Sanskrit for a life spent in the forest</p>
+        </figcaption>
+      </figure>
+
+      <figure class="ph tl" style="--c:2/6;--max:451px">
+        <div class="ph-in"><span class="tape"></span><img src="../assets/labyrinth-aerial-modules-bw.jpg" width="451" height="263" loading="lazy" alt="Black and white aerial photo of interlocking MDF modules forming a spiral"></div>
+        <figcaption>
+          <p class="tag"><b><span class="no">6.1</span>Labyrinth</b></p>
+          <p class="tag muted">Academic Module, group of 5. Form and material study. 2024 to 2025.</p>
+          <p class="hand">one module, no glue or fixings</p>
+        </figcaption>
+      </figure>
+      <figure class="ph tr" style="--c:7/12;--mt:var(--s5);--max:605px">
+        <div class="ph-in"><span class="tape r"></span><img src="../assets/breathing-render-stage-area.jpg" width="605" height="330" loading="lazy" alt="Render of a patterned clay pot wall beside a stage area with a pine tree and seating"></div>
+        <figcaption>
+          <p class="tag"><b><span class="no">6.2</span>Breathing Patterns</b></p>
+          <p class="tag muted">Academic Module, group of 6. Passive design study, Ahmedabad Haat. 2025.</p>
+          <p class="hand">black mud with Multani mitti worked best</p>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="grid" id="list" hidden>
+      <div class="lined card" style="--c:2/12">
+        <table>
+          <caption>Studio Projects, the list</caption>
+          <thead><tr><th scope="col"><span class="opt">Photo</span></th><th scope="col" class="n">No.</th><th scope="col">Project</th><th scope="col" class="opt">Context</th><th scope="col" class="opt">Type</th><th scope="col" class="yr">Year</th></tr></thead>
+          <tbody>
+            <tr><td class="th"><img src="../assets/hph-render-living-dining.jpg" width="72" height="48" loading="lazy" alt=""></td><td class="n">01</td><td><b>Half Past Home</b></td><td class="opt">Graduation Project</td><td class="opt">Residence</td><td class="yr">2025 to 2026</td></tr>
+            <tr><td class="th"><img src="../assets/karkhana-render-bw-hero.jpg" width="72" height="48" loading="lazy" alt=""></td><td class="n">02</td><td><b>Karkhana</b></td><td class="opt">Academic Project</td><td class="opt">Retail</td><td class="yr">2024</td></tr>
+            <tr><td class="th"><img src="../assets/tanna-render-double-height-living.jpg" width="72" height="48" loading="lazy" alt=""></td><td class="n">03</td><td><b>Tanna House</b></td><td class="opt">Internship Project</td><td class="opt">Residential</td><td class="yr">2025</td></tr>
+            <tr><td class="th"><img src="../assets/karnavati-render-canopy-dusk.jpg" width="72" height="48" loading="lazy" alt=""></td><td class="n">04</td><td><b>Karnavati Club</b></td><td class="opt">Internship Project</td><td class="opt">Hospitality</td><td class="yr">2025</td></tr>
+            <tr><td class="th"><img src="../assets/vamvas-render-cabin-section.jpg" width="72" height="48" loading="lazy" alt=""></td><td class="n">05</td><td><b>Vanvas</b></td><td class="opt">Tiny House Competition</td><td class="opt">Residential</td><td class="yr">2024 to 2025</td></tr>
+            <tr><td class="th"><img src="../assets/labyrinth-aerial-modules-bw.jpg" width="72" height="48" loading="lazy" alt=""></td><td class="n">6.1</td><td><b>Labyrinth</b></td><td class="opt">Academic Module</td><td class="opt">Form and material study</td><td class="yr">2024 to 2025</td></tr>
+            <tr><td class="th"><img src="../assets/breathing-render-stage-area.jpg" width="72" height="48" loading="lazy" alt=""></td><td class="n">6.2</td><td><b>Breathing Patterns</b></td><td class="opt">Academic Module</td><td class="opt">Passive design study</td><td class="yr">2025</td></tr>
+          </tbody>
+        </table>
+        <p class="hand">seven so far</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 BEYOND STUDIO -->
+<section class="spread" id="beyond">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="title">Beyond Studio</h2>
+      <p class="measure" style="max-width:44ch">I love creating and pouring my brain out in different forms of art.</p>
+    </div>
+    <div class="grid beyond">
+      <figure class="ph tl" style="--c:1/4;--max:344px">
+        <div class="ph-in"><span class="tape"></span><img src="../assets/fieldnotes-site-3-wardrobe-carcass.jpg" width="344" height="459" loading="lazy" alt="Site photo of a wardrobe carcass being installed"></div>
+        <figcaption>
+          <p class="tag"><b>Site documentation</b></p>
+          <p class="tag muted">From my time at Projects 3.14.</p>
+          <p class="hand">The wardrobe carcass going in, before shutters and veneer.</p>
+        </figcaption>
+      </figure>
+      <figure class="ph tr" style="--c:5/9;--mt:var(--s6);--max:462px">
+        <div class="ph-in"><span class="tape l"></span><img src="../assets/make-clay-pot-prototype.jpg" width="462" height="656" loading="lazy" alt="Four clay pots held in an iron frame against a sunlit stucco wall"></div>
+        <figcaption>
+          <p class="tag"><b>Material and form explorations</b></p>
+          <p class="hand">A prototype from one of my academic projects, made in collaboration with local artisans.</p>
+        </figcaption>
+      </figure>
+      <figure class="ph tl" style="--c:10/13;--mt:var(--s5);--max:343px">
+        <div class="ph-in"><span class="tape r"></span><img src="../assets/fieldnotes-site-1-lime-plaster.jpg" width="343" height="459" loading="lazy" alt="Site photo of lime plaster being worked onto a wall by hand"></div>
+        <figcaption>
+          <p class="hand">Lime plaster worked onto the wall by hand.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="ph tr" style="--c:2/5;--mt:var(--s5);--max:362px">
+        <div class="ph-in"><span class="tape"></span><img src="../assets/make-junk-journal-september.jpg" width="362" height="544" loading="lazy" alt="Black and white photo of her junk journal open on a September page"></div>
+        <figcaption>
+          <p class="tag"><b>Junk journal explorations</b></p>
+          <p class="hand">the real one, September page</p>
+        </figcaption>
+      </figure>
+      <figure class="ph tl" style="--c:6/10;--max:532px">
+        <div class="ph-in"><span class="tape l"></span><img src="../assets/make-crochet-toys-window.jpg" width="532" height="398" loading="lazy" alt="Crochet toys lined up by a window beside a tablet of patterns"></div>
+        <figcaption>
+          <p class="tag"><b>Crochet work</b></p>
+          <p class="hand">the little things I make in between</p>
+        </figcaption>
+      </figure>
+      <figure class="ph tr" style="--c:10/13;--mt:var(--s6);--max:240px">
+        <div class="ph-in"><span class="tape"></span><img src="../assets/labyrinth-test-doubly-curved-coil.jpg" width="240" height="188" loading="lazy" alt="Test photo of interlocking modules curling into a coil"></div>
+        <figcaption>
+          <p class="hand">testing groove after groove</p>
+        </figcaption>
+      </figure>
+
+      <figure class="ph wide sketch-paper" style="--c:1/8">
+        <span class="tape l"></span><img src="../assets/sketch-lounge-chair.png" width="871" height="456" loading="lazy" alt="Line sketch by Daizy of a lounge chair with a potted olive tree and stacked books">
+      </figure>
+      <div class="sketch-note" style="--c:8/12">
+        <p class="tag"><b>Sketching</b></p>
+        <svg class="doodle arrow" style="transform:scaleX(-1)" aria-hidden="true"><use href="#arrow"/></svg>
+        <p class="hand">my silly little sketching</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 IDEAS -->
+<section class="spread" id="ideas">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="title">Ideas</h2>
+      <p class="hand" style="max-width:12em">a visual spread thru my mind?</p>
+    </div>
+    <div class="grid ideas">
+      <div class="side left" style="--c:1/4;--mt:var(--s5)">
+        <figure class="ph tl">
+          <div class="ph-in"><span class="tape"></span><img src="../assets/doc-travel-gallery-window.jpg" width="523" height="706" loading="lazy" alt="A gallery wall of archive photographs beside a tall green window"></div>
+          <svg class="doodle arrow" aria-hidden="true"><use href="#arrow"/></svg>
+          <figcaption><p class="hand">I like visiting galleries, libraries and spending quiet time there</p></figcaption>
+        </figure>
+        <figure class="ph tr">
+          <div class="ph-in"><span class="tape r"></span><img src="../assets/doc-market-artisan-bangles.jpg" width="440" height="692" loading="lazy" alt="A craftsman making bangles at a flea market stall"></div>
+          <figcaption>
+            <p class="tag muted">Ahmedabad Haat, Alembic City Flea</p>
+            <p class="hand">this, more of this</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div style="--c:4/10">
+      <div class="lined ideas-note">
+        <p><b>Future explorations</b></p>
+        <p>Basically a spread of ideas and future explorations and things I wanna work on in the near future or whatever.</p>
+        <p>&nbsp;</p>
+        <ol>
+          <li><b>Exploring art x design</b>
+            <p class="hand">the art x design bridge, very much interested</p></li>
+          <li><b>Volunteering, community ideas</b>
+            <p class="hand">spreading awareness about local art flea and markets</p></li>
+          <li><b>Art weeks, experiences</b>
+            <p class="hand">always up and about the exhibits in the city</p></li>
+          <li><b>My website building process as part of my ideas too!</b>
+            <p class="hand">see what I did there?</p></li>
+        </ol>
+      </div>
+        <div class="sw-wrap">
+        <ul class="swatches">
+          <li><img src="../assets/swatch-limewash.jpg" width="220" height="63" loading="lazy" alt="Material swatch, pale sand limewash plaster"><p class="hand">limewash</p></li>
+          <li><img src="../assets/swatch-burl-veneer.jpg" width="220" height="63" loading="lazy" alt="Material swatch, deep brown burl veneer"><p class="hand">burl veneer</p></li>
+          <li><img src="../assets/swatch-linens.jpg" width="221" height="63" loading="lazy" alt="Material swatch, soft off white linen"><p class="hand">linens</p></li>
+          <li><img src="../assets/swatch-handmade-tiles.jpg" width="220" height="63" loading="lazy" alt="Material swatch, pale handmade tiles"><p class="hand">handmade tiles</p></li>
+          <li><img src="../assets/swatch-ss-accents.jpg" width="221" height="63" loading="lazy" alt="Material swatch, brushed steel edge"><p class="hand">SS accents</p></li>
+        </ul>
+        <p class="tag muted" style="margin-top:var(--s3)">Swatches from the Half Past Home material board.</p>
+        </div>
+      </div>
+
+      <div class="side right" style="--c:10/13">
+        <figure class="ph tr" style="--max:274px">
+          <div class="ph-in"><span class="tape l"></span><img src="../assets/doc-exhibit-textile-display.jpg" width="274" height="409" loading="lazy" alt="Textile garments displayed before a lattice screen under a skylight at an exhibition"></div>
+          <svg class="doodle arrow" aria-hidden="true"><use href="#arrow"/></svg>
+          <figcaption>
+            <p class="tag muted">Raw Collaborative, India Art Fair, Kanoria Centre for Arts</p>
+            <p class="hand">art weeks, this kind of thing</p>
+          </figcaption>
+        </figure>
+        <p class="sticky tl">building this website counts as an idea too</p>
+        <img class="sketch" src="../assets/sketch-star-green.png" width="511" height="531" loading="lazy" alt="Her hand scribbled green star" style="width:120px;margin-left:auto">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 6 GALLERY STRIP -->
+<section class="wall" id="wall" aria-labelledby="wall-h">
+  <div class="wrap">
+    <div class="head-row" style="margin-bottom:0">
+      <h2 class="title" id="wall-h">Going around, observing</h2>
+      <div class="stack" style="max-width:48ch">
+        <p>My travel itinerary is basically design &amp; arts-crafts hopping, with fun food.</p>
+        <p class="typed-s">Chandigarh, Virasat-e-khalsa, Jaipur, Udaipur, Goa (a local sport counts as art too hehe).</p>
+      </div>
+    </div>
+  </div>
+  <div class="strip" tabindex="0" role="region" aria-label="Photos of places and exhibits, scroll sideways">
+    <ol>
+      <li><span class="tape"></span><img src="../assets/doc-travel-inlay-arch-pavilion.jpg" width="371" height="494" loading="lazy" alt="An inlaid arch pavilion with a glowing platform"><p class="tag"><span class="no">01</span>Inlaid arch pavilion</p></li>
+      <li><span class="tape"></span><img src="../assets/doc-travel-museum-chair-niche.jpg" width="538" height="359" loading="lazy" alt="A museum niche showing a timber chair"><p class="tag"><span class="no">02</span>Chair in a museum niche</p></li>
+      <li><span class="tape"></span><img src="../assets/doc-travel-yellow-doorway.jpg" width="368" height="495" loading="lazy" alt="A glowing yellow and black doorway under a patterned ceiling"><p class="tag"><span class="no">03</span>Yellow doorway</p></li>
+      <li><span class="tape"></span><img src="../assets/doc-exhibit-lamp-pedestals.jpg" width="274" height="409" loading="lazy" alt="Stacked ceramic discs and a lit lamp on black pedestals"><p class="tag"><span class="no">04</span>Exhibit, lamp on pedestals</p></li>
+      <li><span class="tape"></span><img src="../assets/doc-travel-surfboards.jpg" width="323" height="485" loading="lazy" alt="Colourful surfboards under a thatched shade"><p class="tag"><span class="no">05</span>Surfboards</p></li>
+      <li><span class="tape"></span><img src="../assets/doc-home-jhula-blue-door.jpg" width="400" height="600" loading="lazy" alt="A heritage home with a wooden swing and a turquoise door"><p class="tag"><span class="no">06</span>Site visit, swing and blue door</p></li>
+      <li><span class="tape"></span><img src="../assets/doc-pattern-blue-floral.jpg" width="381" height="369" loading="lazy" alt="Blue and cream painted floral pattern"><p class="tag"><span class="no">07</span>Painted floral pattern, travel</p></li>
+      <li><span class="tape"></span><img src="../assets/doc-travel-moonlit-sketchbook.jpg" width="324" height="485" loading="lazy" alt="A sketchbook held up against a moonlit brick wall"><p class="tag"><span class="no">08</span>Sketchbook, moonlight</p></li>
+      <li><span class="tape"></span><img src="../assets/doc-home-four-poster-bed.jpg" width="357" height="475" loading="lazy" alt="A four poster bed with fluted curtains and a breakfast tray"><p class="tag"><span class="no">09</span>Site visit, four poster bed</p></li>
+      <li><span class="tape"></span><img src="../assets/doc-home-living-room-tv.jpg" width="329" height="462" loading="lazy" alt="A warm living room with plants, cane chairs and rugs"><p class="tag"><span class="no">10</span>Site visit, living room</p></li>
+      <li><span class="tape"></span><img src="../assets/doc-site-green-cabinet-shell.jpg" width="445" height="332" loading="lazy" alt="A shell room with green cabinets under a metal ceiling grid"><p class="tag"><span class="no">11</span>Site visit, green cabinets going in</p></li>
+    </ol>
+  </div>
+  <div class="wrap">
+    <div class="wall-foot">
+      <p class="hand ink">scroll sideways, there is more</p>
+      <svg class="doodle arrow" style="stroke:var(--ink)" aria-hidden="true"><use href="#arrow"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- 7 CONTACT -->
+<section class="spread" id="contact">
+  <div class="wrap">
+    <h2 class="title" style="margin-bottom:var(--s6)">Let's connect</h2>
+    <div class="paint">
+      <i></i><i></i><i></i><i></i><i></i>
+      <div class="paint-in">
+        <p class="sticky tl contact-sticky">I'm happiest when I'm making something, finding something new or sharing it with someone.</p>
+        <div class="receipt">
+          <h3 class="mid">Daizy Somaiya</h3>
+          <p class="mid">Interior and space design, Ahmedabad</p>
+          <div class="cut"></div>
+          <dl>
+            <div class="row"><dt>1 x LinkedIn</dt><dd><a href="https://in.linkedin.com/in/daizysomaiya">daizysomaiya</a></dd></div>
+            <div class="row"><dt>1 x Behance</dt><dd><a href="https://www.behance.net/gallery/256907607/Interior-Design-Portfolio-2026">Portfolio 2026</a></dd></div>
+            <div class="row"><dt>1 x Instagram</dt><dd><a href="#">Instagram</a></dd></div>
+          </dl>
+          <div class="cut"></div>
+          <dl><div class="row"><dt><b>Total</b></dt><dd><b>3 ways to say hi</b></dd></div></dl>
+          <p class="mid"><span class="stamped">thank you.</span></p>
+          <div class="cut"></div>
+          <p class="mid muted">Selected works 2024 to 2026. Visitor copy.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap"><span>Daizy Somaiya, junk journal</span><a href="#home">Back to the first page</a></div>
+</footer>
+
+<script>
+(function(){
+  var fig=document.getElementById('player'),btn=document.getElementById('play'),st=document.getElementById('play-state');
+  btn.addEventListener('click',function(){
+    var on=fig.classList.toggle('playing');
+    btn.setAttribute('aria-pressed',on);
+    btn.textContent=on?'Stop':'Play';
+    st.textContent=on?'Now playing, side A.':'Stopped.';
+  });
+  var f=document.getElementById('field'),l=document.getElementById('list'),bf=document.getElementById('v-field'),bl=document.getElementById('v-list');
+  function view(list){f.hidden=list;l.hidden=!list;bf.setAttribute('aria-pressed',!list);bl.setAttribute('aria-pressed',list);}
+  bf.addEventListener('click',function(){view(false)});
+  bl.addEventListener('click',function(){view(true)});
+})();
+</script>
+</body>
+</html>

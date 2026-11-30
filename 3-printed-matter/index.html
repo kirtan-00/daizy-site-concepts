@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Daizy Somaiya. Interior design, selected works 2024 to 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Gaegu:wght@400;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f4ec; --ink:#2f2f2d; --hair:#c9c9b0; --olive:#8b8e60; --red:#991717;
+  --pencil:#5f7480; --butter:#eaddb4; --blue:#b6c7cd;
+  --t1:13px; --t2:14px; --t3:17px; --t4:22px; --t5:40px; --t6:clamp(40px,11.5vw,160px);
+  --s1:4px; --s2:8px; --s3:16px; --s4:24px; --s5:40px; --s6:64px; --s7:104px; --s8:160px;
+  --gut:24px; --head:49px; --edge:clamp(20px,7vw,100px);
+  --sans:"Jost",sans-serif; --mono:"Courier Prime",monospace; --hand:"Gaegu",cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--paper)}
+body{font-family:var(--sans);font-weight:300;font-size:var(--t3);line-height:1.5;color:var(--ink);background:var(--paper);overflow-x:hidden;counter-reset:pl}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+h1,h2,h3{font-weight:300;line-height:1.1}
+ul{list-style:none}
+
+/* shared pieces */
+.wrap{max-width:1440px;margin-inline:auto;padding-inline:var(--edge)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut)}
+.data{font-family:var(--sans);font-size:var(--t2);line-height:1.5;font-weight:400}
+.data-s{font-family:var(--sans);font-size:var(--t1);line-height:1.5;font-weight:400}
+/* Courier only on typed paper objects */
+.slip .data,.slip .data-s,.receipt .data,.receipt li a{font-family:var(--mono)}
+.olive{color:var(--olive)}
+.hand{font-family:var(--hand);font-size:var(--t4);line-height:1.2;color:var(--pencil);font-weight:400}
+.lead{font-size:var(--t4);line-height:1.35}
+.sec{padding-top:var(--s8)}
+.shead{margin-bottom:var(--s6);align-items:baseline}
+.shead h2{grid-column:1 / 9;font-size:var(--t5);padding-block:.05em}
+.shead .note{grid-column:10 / 13;font-size:var(--t2);font-weight:400}
+/* every caption on the page: red plate number, then title and one line */
+.cap{font-family:var(--sans);font-weight:400;font-size:var(--t1);line-height:1.5;margin-top:var(--s2);color:var(--ink)}
+.cap b{font-weight:500;color:var(--red);margin-right:var(--s2)}
+.cap b::before{counter-increment:pl;content:counter(pl,decimal-leading-zero)}
+.mul{mix-blend-mode:multiply;filter:brightness(1.13)}
+.tape{position:absolute;width:64px;height:20px;background:rgba(234,221,180,.8);top:-10px;left:50%;margin-left:-32px;transform:rotate(-2deg)}
+.shadow{box-shadow:0 1px 2px rgba(47,47,45,.2)}
+
+/* header */
+.top{position:fixed;inset:0 0 auto 0;z-index:10;background:var(--paper);border-bottom:1px solid var(--hair)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:var(--s4);min-height:48px}
+.top a{font-family:var(--sans);font-weight:400;font-size:var(--t2);text-decoration:none;display:inline-block;padding-block:var(--s2)}
+.top a:hover{text-decoration:underline}
+.top nav ul{display:flex;flex-wrap:wrap;column-gap:var(--s4)}
+
+/* opening */
+.open{padding-top:calc(var(--head) + var(--s5))}
+.open .runline{display:flex;justify-content:space-between}
+.open h1{font-size:var(--t6);letter-spacing:-.02em;margin-top:var(--s3);margin-left:-.04em;padding-block:.05em;white-space:nowrap}
+.open .hero{margin-top:var(--s4)}
+.open .hero img{width:100%}
+.open .cols{margin-top:var(--s6);align-items:start}
+.open .left{grid-column:1 / 6}
+.open .right{grid-column:7 / 13}
+.open .lead{margin-bottom:var(--s4);max-width:19em}
+.open .left p + p{max-width:26em}
+.open .right img{width:100%}
+
+/* about */
+.about .text{grid-column:1 / 7}
+.about .text p + p{margin-top:var(--s3)}
+.about .text .body{max-width:34em}
+.about .side{grid-column:8 / 13}
+.cv{margin-top:var(--s6);font-size:var(--t2);font-weight:400;line-height:1.5}
+.cv h3{font-size:var(--t4);font-weight:400;line-height:1.2;padding-bottom:var(--s2);border-bottom:1px solid var(--hair)}
+.cv dl + h3{margin-top:var(--s5)}
+.cv dl > div{display:grid;grid-template-columns:200px 1fr;column-gap:var(--s3);padding-block:var(--s2);border-bottom:1px solid var(--hair)}
+.cv dt{color:var(--olive)}
+.cv.also dl > div{grid-template-columns:112px 1fr}
+
+.guide{position:relative;aspect-ratio:600 / 640;width:100%}
+.guide .strip{position:absolute;left:0;top:0;width:100%;height:68.75%;background:var(--ink)}
+.guide .fr{position:absolute;top:5.3125%;height:58.125%;width:45.667%;object-fit:cover}
+.guide .fr1{left:3.667%}
+.guide .fr2{left:50.667%;object-position:50% 70%}
+.guide .fl{position:absolute;top:1.2%;color:var(--paper);opacity:.7}
+.guide .fl1{left:3.667%}.guide .fl2{left:50.667%}
+.guide svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.pen{fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.pen.white{stroke:var(--paper)}
+.pen.grey{stroke:var(--pencil)}
+.guide .reel{transform-box:fill-box;transform-origin:center}
+.guide.playing .reel{animation:turn 7s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+.guide .desk{position:absolute;left:0;top:76%;width:50%}
+.guide button{font-family:var(--sans);font-weight:400;font-size:var(--t2);color:var(--ink);background:none;border:1px solid var(--ink);border-radius:0;padding:var(--s2) var(--s3);margin-top:var(--s2);min-width:88px}
+.guide button:hover{background:var(--butter)}
+.guide .state{margin-top:var(--s2)}
+
+/* tabletop: other stuff I'm into */
+.table{background:rgba(201,201,176,.34);margin-top:var(--s7);padding-block:var(--s6)}
+.table .top-in{position:relative;height:690px}
+.scrap{position:absolute;transition:translate .2s ease}
+.scrap:hover{translate:0 -2px}
+.sheet{background:var(--paper);padding:var(--s4) var(--s4) var(--s4)}
+.sheet li{display:flex;align-items:center;gap:var(--s2);line-height:34px;border-bottom:1px solid var(--blue)}
+.sheet h3{font-family:var(--hand);font-size:var(--t4);font-weight:700;color:var(--red);line-height:34px;border-bottom:1px solid var(--blue)}
+.slip{background:var(--paper);padding:var(--s3)}
+.slip .hand{display:block;margin-top:var(--s2)}
+.slip .row{display:flex;justify-content:space-between;gap:var(--s3);border-top:1px solid var(--hair);padding-block:var(--s1)}
+.circ{position:relative;display:inline-block}
+.circ svg{position:absolute;left:-10px;top:-6px;width:calc(100% + 20px);height:calc(100% + 12px);overflow:visible}
+.insta{background:var(--paper);padding:var(--s3) var(--s3) var(--s2)}
+.insta .hand{display:block;margin-top:var(--s2);text-align:center}
+.sw img{width:200px}
+.sw .hand{display:block;margin:2px 0 var(--s2)}
+.sc1{left:0;top:40px;width:316px;transform:rotate(1.6deg)}
+.sc2{left:33%;top:8px;width:330px;transform:rotate(-1.2deg);z-index:2}
+.sc3{left:66%;top:48px;width:400px;transform:rotate(2.2deg)}
+.sc4{left:3%;top:330px;width:290px;transform:rotate(-2.6deg)}
+.sc5{left:30%;top:500px;width:200px;transform:rotate(-1.4deg)}
+.sc6{left:50%;top:470px;width:380px;transform:rotate(1deg);mix-blend-mode:multiply}
+.sc7{left:82%;top:372px;width:212px;transform:rotate(-2deg)}
+
+/* projects */
+.switch{display:flex;gap:var(--s3);align-items:baseline}
+.switch button{font-family:var(--sans);font-weight:400;font-size:var(--t2);color:var(--ink);background:none;border:0;padding:var(--s2) 0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.switch button[aria-pressed="true"]{text-decoration:none;color:var(--olive)}
+.proj[data-view="field"] .list{display:none}
+.proj[data-view="list"] .field{display:none}
+.spread{row-gap:var(--s5);align-items:start}
+.spread + .spread{margin-top:var(--s8)}
+.spread figure img{width:100%}
+.meta .num{display:inline-block;margin-right:12px;font-size:var(--t2);font-weight:500;color:var(--red);letter-spacing:0}
+.meta h3{font-size:var(--t5);margin:var(--s1) 0 var(--s4);padding-block:.05em}
+.meta dl{font-size:var(--t2);font-weight:400;line-height:1.5;border-top:1px solid var(--hair)}
+.meta dl > div{display:grid;grid-template-columns:72px 1fr;column-gap:var(--s2);padding-block:var(--s2);border-bottom:1px solid var(--hair)}
+.meta dt{color:var(--olive)}
+.spread .about-line{max-width:30em}
+/* A: big image left, particulars right */
+.sp-a .main{grid-column:1 / 9;grid-row:1}
+.sp-a .meta{grid-column:10 / 13;grid-row:1}
+.sp-a .about-line{grid-column:1 / 5;grid-row:2}
+.sp-a .pa{grid-column:5 / 9;grid-row:2}
+.sp-a .pb{grid-column:10 / 13;grid-row:2}
+/* B: particulars left, big image right */
+.sp-b .meta{grid-column:1 / 4;grid-row:1}
+.sp-b .main{grid-column:5 / 13;grid-row:1}
+.sp-b .pb{grid-column:1 / 4;grid-row:2}
+.sp-b .pa{grid-column:5 / 9;grid-row:2}
+.sp-b .about-line{grid-column:9 / 13;grid-row:2}
+.spread .wide{grid-column:1 / 13;grid-row:3}
+/* C: smaller studies */
+.sp-c .meta{grid-column:1 / 4}
+.sp-c .mid{grid-column:5 / 10}
+.sp-c .mid .about-line{margin-top:var(--s4)}
+.sp-c .col{grid-column:10 / 13;display:grid;row-gap:var(--s4)}
+
+.list table{width:100%;border-collapse:collapse;font-size:var(--t2);font-weight:400;line-height:1.5}
+.list th{font-weight:400;color:var(--olive);text-align:left;padding:0 var(--s3) var(--s2) 0;border-bottom:1px solid var(--hair)}
+.list td{vertical-align:top;padding:var(--s3) var(--s3) var(--s3) 0;border-bottom:1px solid var(--hair)}
+.list td.th{width:136px}
+.list td.th img{width:120px;height:80px;object-fit:cover}
+.list td.no{color:var(--red);white-space:nowrap}
+.list td.ti{font-family:var(--sans);font-size:var(--t4);line-height:1.2;font-weight:400;white-space:nowrap;padding-top:13px}
+
+/* beyond */
+#beyond{counter-reset:pl 23}
+.group{align-items:start;row-gap:var(--s4)}
+.group + .group{margin-top:var(--s7)}
+.group .label{grid-column:1 / 4;align-self:start}
+.group .label h3{font-size:var(--t4);font-weight:400;line-height:1.2;margin-bottom:var(--s2)}
+.group figure img{width:100%}
+.g-a{grid-column:4 / 7}.g-b{grid-column:7 / 10}.g-c{grid-column:10 / 13}
+.g-wide{grid-column:4 / 10}
+.pair{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s3)}
+
+/* places strip */
+.strip-sec{padding-top:var(--s7)}
+.strip-sec .intro{margin-bottom:var(--s5)}
+.strip-sec .intro h3{grid-column:1 / 4;font-size:var(--t4);font-weight:400;line-height:1.2}
+.strip-sec .intro p{grid-column:4 / 10}
+.strip-sec .intro .hint{grid-column:10 / 13}
+.rail{display:flex;gap:var(--gut);overflow-x:auto;padding:0 var(--edge) var(--s4);align-items:flex-start;scroll-snap-type:x proximity;max-width:1440px;margin-inline:auto}
+.rail figure{flex:0 0 auto;scroll-snap-align:start;scroll-margin-left:var(--edge)}
+.rail img{height:320px;width:auto;max-width:none}
+
+/* ideas */
+.ideas .paper{grid-column:1 / 7;align-self:start;position:relative;padding:var(--s5) var(--s5) var(--s5) var(--s7);
+  background-color:rgba(234,221,180,.5);background-image:repeating-linear-gradient(to bottom,transparent 0 39px,var(--blue) 39px 40px);background-position:0 var(--s5)}
+.ideas .paper::before{content:"";position:absolute;left:var(--s6);top:0;bottom:0;width:1px;background:var(--red);opacity:.7}
+.ideas .paper > .hd{line-height:40px;color:var(--olive)}
+.ideas .paper > .hd2{line-height:40px}
+.req{position:relative}
+.req .n{position:absolute;left:-56px;font-weight:500;font-size:var(--t2);line-height:40px;color:var(--red)}
+.req h3{font-size:var(--t4);font-weight:400;line-height:40px;margin-top:40px}
+.req .hand{line-height:40px;display:block}
+.req svg{vertical-align:middle;margin-left:var(--s2)}
+.ideas .pins{grid-column:8 / 13;position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:var(--gut);row-gap:var(--s5);align-content:start}
+.pin{position:relative}
+.pin img.ph{width:100%}
+.p1{grid-column:1 / 4;transform:rotate(1deg)}
+.p2{grid-column:4 / 6;transform:rotate(-1deg);margin-top:var(--s7)}
+.sticky{grid-column:1 / 4;background:var(--butter);padding:var(--s4) var(--s3);transform:rotate(-1.5deg);margin-top:var(--s3)}
+.star{position:absolute;width:104px;right:-24px;top:-40px}
+
+/* contact */
+.out .fieldbox{position:relative;overflow:hidden;background:var(--blue);padding:var(--s7) var(--s5);display:flex;justify-content:center}
+.out .blob{position:absolute;border-radius:50%;filter:blur(60px)}
+.out .b1{width:46%;height:70%;left:-6%;top:-10%;background:var(--butter)}
+.out .b2{width:40%;height:60%;right:-4%;bottom:-16%;background:var(--olive);opacity:.55}
+.out .b3{width:22%;height:36%;left:56%;top:6%;background:var(--paper);opacity:.9}
+.out .b4{width:16%;height:30%;left:22%;bottom:-6%;background:var(--red);opacity:.22}
+.out .b5{width:26%;height:40%;left:30%;top:30%;background:var(--pencil);opacity:.3}
+.slipwrap{position:relative;width:100%;max-width:380px}
+.receipt{position:relative;background:var(--paper);padding:var(--s5) var(--s4) var(--s4)}
+.receipt h3{font-size:var(--t5);padding-block:.05em;margin-bottom:var(--s3)}
+.receipt .rule{border-top:1px dotted var(--ink);margin-block:var(--s3)}
+.receipt .two{display:flex;justify-content:space-between;gap:var(--s3)}
+.receipt li{border-bottom:1px solid var(--hair)}
+.receipt li a{display:grid;grid-template-columns:40px 1fr auto;align-items:center;text-decoration:none;padding-block:var(--s3);font-family:var(--mono);font-size:var(--t2)}
+.receipt li a span:first-child{color:var(--red)}
+.receipt li a:hover .go{text-decoration:underline}
+.receipt .go{color:var(--olive)}
+.receipt .ty{font-size:var(--t4);margin-top:var(--s4)}
+.note-img{position:absolute;width:168px;right:-150px;top:-56px;transform:rotate(4deg)}
+.foot{padding-block:var(--s6);display:flex;justify-content:space-between;gap:var(--s3)}
+
+@media (prefers-reduced-motion:reduce){
+  .guide.playing .reel{animation:none}
+  .scrap{transition:none}
+}
+
+@media (max-width:1100px){
+  .top .wrap{flex-direction:column;align-items:flex-start;gap:0;padding-block:var(--s1)}
+  .top .name{display:none}
+  .top nav ul{column-gap:var(--s3)}
+  :root{--head:72px}
+  .table .top-in{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:var(--s5) var(--s4);align-items:start}
+  .scrap{position:relative;left:auto;top:auto;width:auto;max-width:100%}
+  .sc6{grid-column:1 / 3;max-width:380px}
+  .sc7{max-width:212px}.sc5{max-width:200px}
+}
+@media (max-width:760px){
+  :root{--s7:72px;--s8:104px;--gut:16px}
+  .top a{font-size:var(--t2)}
+  .open .runline{flex-wrap:wrap;column-gap:var(--s3)}
+  .shead{margin-bottom:var(--s5)}
+  .shead h2,.shead .note{grid-column:1 / 13}
+  .shead .note{margin-top:var(--s2)}
+  .open .left,.open .right,.about .text,.about .side,.ideas .paper,.ideas .pins{grid-column:1 / 13}
+  .open .cols{margin-top:var(--s5)}
+  .open .right,.about .side{margin-top:var(--s6)}
+  .cv dl > div{grid-template-columns:112px 1fr}
+  .table .top-in{grid-template-columns:1fr;justify-items:start}
+  .sc6{grid-column:auto}
+  .sc1,.sc3{width:100%;max-width:400px}
+  .sc2{width:100%;max-width:330px;justify-self:end}
+  .sc4{max-width:290px;justify-self:end}
+  .sc7{justify-self:end}
+  .spread{row-gap:var(--s4)}
+  .spread + .spread{margin-top:var(--s7)}
+  .sp-a .meta,.sp-b .meta,.sp-c .meta{grid-column:1 / 13;grid-row:1}
+  .sp-a .main,.sp-b .main{grid-column:1 / 13;grid-row:2}
+  .sp-a .about-line,.sp-b .about-line{grid-column:1 / 13;grid-row:3}
+  .sp-a .pa,.sp-b .pa{grid-column:1 / 8;grid-row:4}
+  .sp-a .pb,.sp-b .pb{grid-column:8 / 13;grid-row:4}
+  .spread .wide{grid-row:5}
+  .sp-c .mid,.sp-c .col{grid-column:1 / 13}
+  .sp-c .col{grid-template-columns:1fr 1fr;column-gap:var(--gut);align-items:start}
+  .list table,.list tbody,.list tr,.list td{display:block}
+  .list thead{display:none}
+  .list tr{border-bottom:1px solid var(--hair);padding-block:var(--s3);overflow:hidden}
+  .list td{border:0;padding:0}
+  .list td.th{float:left;width:136px}
+  .list td.ti{padding:0 0 var(--s2);white-space:normal}
+  .list td[data-l]{margin-left:136px}
+  .list td[data-l]::before{content:attr(data-l) ": ";color:var(--olive)}
+  .group .label{grid-column:1 / 13;margin-bottom:var(--s2)}
+  .g-a{grid-column:1 / 7}.g-b{grid-column:7 / 13}.g-c{grid-column:1 / 7}
+  .g-wide{grid-column:1 / 13}
+  .strip-sec .intro h3,.strip-sec .intro p,.strip-sec .intro .hint{grid-column:1 / 13}
+  .strip-sec .intro p{margin-block:var(--s2)}
+  .rail img{height:260px}
+  .ideas .paper{padding:var(--s5) var(--s3) var(--s5) 56px}
+  .ideas .paper::before{left:40px}
+  .req .n{left:-44px}
+  .ideas .pins{margin-top:var(--s6)}
+  .star{right:0}
+  .out .fieldbox{padding:var(--s6) var(--s3) var(--s5)}
+  .slipwrap{margin-top:var(--s7)}
+  .note-img{width:128px;right:8px;top:-128px}
+  .req h3 svg{display:none}
+  .foot{flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="#home">Daizy Somaiya</a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Studio Projects</a></li>
+        <li><a href="#beyond">Beyond Studio</a></li>
+        <li><a href="#ideas">Ideas</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- OPENING -->
+<section class="open wrap" id="home">
+  <p class="runline data"><span>Interior Design</span><span class="olive">Selected Works 2024 to 2026</span></p>
+  <h1>Daizy Somaiya</h1>
+  <figure class="hero">
+    <img src="../assets/hph-render-living-dining.jpg" width="1600" height="838" alt="Render of the living and dining room of Half Past Home at golden hour, timber beams, a walnut table, cream sofas and the sea beyond the glass">
+    <figcaption class="cap"><b></b>Half Past Home. Living and dining at golden hour.</figcaption>
+  </figure>
+  <div class="grid cols">
+    <div class="left">
+      <p class="lead">Good design, I believe, is something you feel before you can explain it.</p>
+      <p>I'm happiest when I'm making something, finding something new or sharing it with someone.</p>
+    </div>
+    <figure class="right">
+      <img class="mul" src="../assets/sketch-arched-window-room.png" width="1228" height="665" alt="Her pencil and wash sketch of a room with a tall arched window, a chandelier, a framed picture and three dining chairs">
+      <figcaption class="cap"><b></b>Room with an arched window. Pencil and wash.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec about" id="about">
+  <div class="wrap">
+    <header class="shead grid">
+      <h2>About</h2>
+      <p class="note">Who &amp; What?</p>
+    </header>
+    <div class="grid">
+      <div class="text">
+        <div class="body">
+          <p class="lead">I'm Daizy Somaiya, a recent design graduate in Environment &amp; Space Design from GLS Institute of Design.</p>
+          <p>I design around people; spaces that are functional, personal, and settle into a home over time. I learn from every space I step into and bring that curiosity into everything I work on.</p>
+        </div>
+
+        <div class="cv">
+          <h3>Education</h3>
+          <dl>
+            <div><dt>2022 to 2026</dt><dd>B. Design in Environment and Space Design, GLS Institute of Design</dd></div>
+            <div><dt>2014 to 2022</dt><dd>Secondary and Higher Secondary, Udgam School For Children</dd></div>
+          </dl>
+          <h3>Experience</h3>
+          <dl>
+            <div><dt>Nov 2025 to Apr 2026</dt><dd>Junior Interior Designer, Projects 3.14, Ahmedabad. Graduation Project.</dd></div>
+            <div><dt>May 2025 to Oct 2025</dt><dd>Interior Design Intern, Projects 3.14, Ahmedabad</dd></div>
+            <div><dt>Dec 2024 to Mar 2025</dt><dd>Tiny House Competition, Volume Zero Architects</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="side">
+        <div class="guide" id="guide">
+          <div class="strip"></div>
+          <span class="fl fl1 data-s">1</span>
+          <span class="fl fl2 data-s">2</span>
+          <img class="fr fr1" src="../assets/portrait-daizy-bw-laughing-clean.jpg" width="352" height="446" alt="Black and white photo of Daizy laughing in a pillared arcade, a bag on her shoulder">
+          <img class="fr fr2" src="../assets/portrait-daizy-bw-cv.jpg" width="287" height="456" alt="Black and white photo of Daizy smiling in a dim room with a ceiling fan behind her">
+          <svg viewBox="0 0 600 640" aria-hidden="true" focusable="false">
+            <!-- headphones, stand in for her own doodle -->
+            <path class="pen white" d="M199 192 C197 92 276 94 274 192"/>
+            <ellipse class="pen white" cx="196" cy="202" rx="8" ry="15"/>
+            <ellipse class="pen white" cx="277" cy="202" rx="8" ry="15"/>
+            <path class="pen white" d="M279 217 C296 270 262 330 286 392 C290 410 296 428 300 440"/>
+            <path class="pen grey" d="M300 440 C306 470 352 452 372 490"/>
+            <!-- cassette player, stand in -->
+            <rect class="pen grey" x="330" y="490" width="232" height="140" rx="10"/>
+            <rect class="pen grey" x="346" y="503" width="200" height="30" rx="3"/>
+            <text x="446" y="525" text-anchor="middle" font-family="Courier Prime,monospace" font-size="19" fill="#5f7480">mixtape, side A</text>
+            <rect class="pen grey" x="388" y="548" width="116" height="44" rx="8"/>
+            <g class="reel"><circle class="pen grey" cx="418" cy="570" r="13"/><path class="pen grey" d="M418 561v5M410 575l4-3M426 575l-4-3"/></g>
+            <g class="reel"><circle class="pen grey" cx="474" cy="570" r="13"/><path class="pen grey" d="M474 561v5M466 575l4-3M482 575l-4-3"/></g>
+            <path class="pen grey" d="M374 630 L386 607 H506 L518 630"/>
+          </svg>
+          <div class="desk">
+            <p class="hand">90s Rock Music :]</p>
+            <button type="button" id="play" aria-pressed="false">Play</button>
+            <p class="data-s olive state" id="playstate" aria-live="polite">Mixtape, not playing.</p>
+          </div>
+        </div>
+        <div class="cv also">
+          <h3>Also</h3>
+          <dl>
+            <div><dt>Tools</dt><dd>AutoCAD, InDesign, SketchUp, Photoshop, Enscape, Procreate, V Ray</dd></div>
+            <div><dt>Languages</dt><dd>English, Hindi, Gujarati</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- other stuff I'm into -->
+  <div class="table">
+    <div class="wrap">
+      <div class="top-in">
+        <div class="scrap slip shadow sc1">
+          <p class="data">GLS Institute of Design</p>
+          <div class="row data-s"><span>B. Design in Environment and Space Design</span></div>
+          <div class="row data-s"><span>2022 to 2026</span></div>
+          <span class="hand">a recent design graduate</span>
+        </div>
+
+        <div class="scrap sheet shadow sc2">
+          <span class="tape" style="left:22%"></span><span class="tape" style="left:78%;transform:rotate(3deg)"></span>
+          <h3>Other stuff I'm into</h3>
+          <ul class="hand">
+            <li>Crocheting <svg width="22" height="18" viewBox="0 0 22 18" aria-hidden="true"><path class="pen grey" d="M3 10 L8 15 L19 3"/></svg></li>
+            <li>Reading</li>
+            <li>Health</li>
+            <li>Photography</li>
+            <li>Pixar Movies</li>
+            <li>Junk Journaling <svg width="22" height="18" viewBox="0 0 22 18" aria-hidden="true"><path class="pen grey" d="M3 9 L7 15 L19 4"/></svg></li>
+            <li>Sketching</li>
+            <li>90s Rock Music :]</li>
+          </ul>
+        </div>
+
+        <div class="scrap slip shadow sc3">
+          <p class="data">Projects 3.14, Ahmedabad</p>
+          <div class="row data-s"><span>Interior Design Intern</span><span>May 2025 to Oct 2025</span></div>
+          <div class="row data-s"><span>Junior Interior Designer</span><span>Nov 2025 to Apr 2026</span></div>
+          <div class="row data-s"><span>Vendor Coordination, Client Presentations,
+            <span class="circ">Site Visits<svg viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><path d="M8 16 C6 4 40 1 68 3 C92 5 98 12 94 20 C88 29 40 30 20 26 C8 23 4 14 14 8" fill="none" stroke="#5f7480" stroke-width="1.8" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></span></div>
+          <span class="hand">Most of what I learned this year happened on site.</span>
+        </div>
+
+        <figure class="scrap insta shadow sc4">
+          <img src="../assets/make-crochet-toys-window.jpg" width="532" height="398" loading="lazy" alt="Crochet toys on a window sill beside a tablet of patterns">
+          <figcaption class="hand">Crocheting</figcaption>
+        </figure>
+
+        <div class="scrap sw sc5">
+          <img class="shadow" src="../assets/swatch-limewash.jpg" width="220" height="63" loading="lazy" alt="Material swatch of pale limewash plaster">
+          <span class="hand">limewash</span>
+          <img class="shadow" src="../assets/swatch-burl-veneer.jpg" width="220" height="63" loading="lazy" alt="Material swatch of deep brown burl veneer">
+          <span class="hand">burl veneer</span>
+        </div>
+
+        <figure class="scrap sc6">
+          <img class="mul" src="../assets/sketch-lounge-chair.png" width="871" height="456" loading="lazy" alt="Her line sketch of a lounge chair with a potted olive tree and stacked books">
+          <figcaption class="hand">Sketching</figcaption>
+        </figure>
+
+        <figure class="scrap insta shadow sc7">
+          <img src="../assets/make-sunset-terrace-crochet.jpg" width="288" height="384" loading="lazy" alt="Sunset over a terrace, crochet work and a rabbit in the foreground">
+          <figcaption class="hand">Photography</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STUDIO PROJECTS -->
+<section class="sec wrap proj" id="projects" data-view="field">
+  <header class="shead grid">
+    <h2>Studio Projects</h2>
+    <div class="note switch">
+      <span class="olive">View:</span>
+      <button type="button" data-set="field" aria-pressed="true">Field</button>
+      <button type="button" data-set="list" aria-pressed="false">List</button>
+    </div>
+  </header>
+
+  <div class="field">
+
+    <article class="spread grid sp-a">
+      <figure class="main">
+        <img src="../assets/hph-render-kitchen.jpg" width="997" height="507" loading="lazy" alt="Render of the Half Past Home kitchen with a walnut island, stools, handmade tile and black pendants">
+        <figcaption class="cap"><b></b>Half Past Home. The kitchen island, part of the social core.</figcaption>
+      </figure>
+      <div class="meta">
+        <h3><span class="num">01</span>Half Past Home</h3>
+        <dl>
+          <div><dt>Context</dt><dd>Graduation Project</dd></div>
+          <div><dt>Type</dt><dd>Residence</dd></div>
+          <div><dt>Scope</dt><dd>Entire 4 bhk Home</dd></div>
+          <div><dt>Year</dt><dd>2025 to 2026</dd></div>
+          <div><dt>Role</dt><dd>Lead Designer</dd></div>
+        </dl>
+      </div>
+      <p class="about-line">Half Past Home reimagines an apartment that looks out over the sea in Versova, turning a four bedroom plan into a calmer home of three for a young couple who love to host.</p>
+      <figure class="pa">
+        <img class="mul" src="../assets/drawing-hph-final-plan.png" width="1221" height="934" loading="lazy" alt="Her final furnished floor plan of Half Past Home in brown linework">
+        <figcaption class="cap"><b></b>Final spatial resolution. Furnished plan.</figcaption>
+      </figure>
+      <figure class="pb">
+        <img src="../assets/hph-render-balcony-lounge.jpg" width="657" height="508" loading="lazy" alt="Render of a round boucle chair and sofa by a window wall facing the sea">
+        <figcaption class="cap"><b></b>Lounge by the window wall.</figcaption>
+      </figure>
+    </article>
+
+    <article class="spread grid sp-b">
+      <div class="meta">
+        <h3><span class="num">02</span>Karkhana</h3>
+        <dl>
+          <div><dt>Context</dt><dd>Academic Project</dd></div>
+          <div><dt>Type</dt><dd>Retail</dd></div>
+          <div><dt>Scope</dt><dd>Entire Retail Store</dd></div>
+          <div><dt>Year</dt><dd>2024</dd></div>
+          <div><dt>Role</dt><dd>Concept, Drawings, 3D Visualization</dd></div>
+        </dl>
+      </div>
+      <figure class="main">
+        <img src="../assets/karkhana-render-thread-wall-reception.jpg" width="1600" height="804" loading="lazy" alt="Render of the Karkhana reception, a thread wall behind a stepped marble and walnut counter">
+        <figcaption class="cap"><b></b>Karkhana. The thread wall behind the reception counter.</figcaption>
+      </figure>
+      <figure class="pb">
+        <img src="../assets/karkhana-render-bw-hero.jpg" width="1421" height="1600" loading="lazy" alt="Black and white render of the store with garment rails, track lights, a display table and stools">
+        <figcaption class="cap"><b></b>The store floor.</figcaption>
+      </figure>
+      <figure class="pa">
+        <img class="mul" src="../assets/sketch-shopfront.png" width="1496" height="1031" loading="lazy" alt="Her pencil sketch of the Ensemble shopfront with a striped awning, double doors and mannequins">
+        <figcaption class="cap"><b></b>Ensemble shopfront. Pencil sketch.</figcaption>
+      </figure>
+      <p class="about-line">Karkhana is a retail project for Ensemble, India's first multi designer boutique, founded by Tarun Tahiliani. The brief called for a contemporary, fusion language, an "organised messy" that could hold couture without ever feeling precious.</p>
+      <figure class="wide">
+        <img class="mul" src="../assets/drawing-karkhana-section-aa.png" width="1724" height="370" loading="lazy" alt="Her full length section drawing through the store, with dimensions">
+        <figcaption class="cap"><b></b>Section AA, the full length of the store.</figcaption>
+      </figure>
+    </article>
+
+    <article class="spread grid sp-a">
+      <figure class="main" style="max-width:788px">
+        <img src="../assets/tanna-render-parents-bedroom.jpg" width="788" height="426" loading="lazy" alt="Render of the parents bedroom in Tanna House with a cane headboard and fluted timber panelling">
+        <figcaption class="cap"><b></b>Tanna House. Parents bedroom.</figcaption>
+      </figure>
+      <div class="meta">
+        <h3><span class="num">03</span>Tanna House</h3>
+        <dl>
+          <div><dt>Context</dt><dd>Internship Project</dd></div>
+          <div><dt>Type</dt><dd>Residential</dd></div>
+          <div><dt>Scope</dt><dd>Layouts, Design, Details</dd></div>
+          <div><dt>Year</dt><dd>2025</dd></div>
+          <div><dt>Role</dt><dd>Concept, Drawings, 3D Visualization</dd></div>
+        </dl>
+      </div>
+      <p class="about-line">Tanna House follows a residence from planning into documentation. I worked on the design, planning the home around how the family actually moves through the day.</p>
+      <figure class="pa">
+        <img class="mul" src="../assets/drawing-tanna-gf-furniture-plan.png" width="744" height="1098" loading="lazy" alt="Her ground floor furniture layout of Tanna House in black linework">
+        <figcaption class="cap"><b></b>Ground floor, furniture layout.</figcaption>
+      </figure>
+      <figure class="pb">
+        <img src="../assets/tanna-render-double-height-living.jpg" width="449" height="602" loading="lazy" alt="Render of a double height living room with a floral mural and low timber seating">
+        <figcaption class="cap"><b></b>Double height living room.</figcaption>
+      </figure>
+    </article>
+
+    <article class="spread grid sp-b">
+      <div class="meta">
+        <h3><span class="num">04</span>Karnavati Club</h3>
+        <dl>
+          <div><dt>Context</dt><dd>Internship Project</dd></div>
+          <div><dt>Type</dt><dd>Hospitality</dd></div>
+          <div><dt>Scope</dt><dd>Canopy, WCs, Temple</dd></div>
+          <div><dt>Year</dt><dd>2025</dd></div>
+          <div><dt>Role</dt><dd>Drawings, 3D Visualization</dd></div>
+        </dl>
+      </div>
+      <figure class="main">
+        <img class="mul" src="../assets/drawing-karnavati-canopy-part-plan.png" width="1132" height="519" loading="lazy" alt="Her part plan of a curving walkway canopy with herringbone paving and dimensions">
+        <figcaption class="cap"><b></b>Karnavati Club. Walkway canopy, part plan.</figcaption>
+      </figure>
+      <figure class="pb">
+        <img src="../assets/karnavati-site-temple-photo.jpg" width="425" height="520" loading="lazy" alt="Site photo of the finished temple with a lotus mural and a white arched niche">
+        <figcaption class="cap"><b></b>The temple, on site.</figcaption>
+      </figure>
+      <figure class="pa">
+        <img src="../assets/karnavati-render-canopy-dusk.jpg" width="449" height="602" loading="lazy" alt="Render of the timber walkway canopy among trees at dusk">
+        <figcaption class="cap"><b></b>The canopy at dusk.</figcaption>
+      </figure>
+      <p class="about-line">Karnavati Club let me work inside a project at a much larger, civic scale, contributing to its parts rather than a single room. My pieces were a walkway canopy, the public washrooms, and a small temple, each taken from early concept into drawings ready for execution and detailed for heavy daily use.</p>
+    </article>
+
+    <article class="spread grid sp-c">
+      <div class="meta">
+        <h3><span class="num">05</span>Vanvas</h3>
+        <dl>
+          <div><dt>Context</dt><dd>Tiny House Competition</dd></div>
+          <div><dt>Type</dt><dd>Residential</dd></div>
+          <div><dt>Scope</dt><dd>Layouts, Design</dd></div>
+          <div><dt>Year</dt><dd>2024 to 2025</dd></div>
+          <div><dt>Role</dt><dd>Concept, Drawings, 3D Visualization</dd></div>
+        </dl>
+      </div>
+      <div class="mid">
+        <figure>
+          <img src="../assets/vamvas-render-site-aerial-bw.jpg" width="582" height="412" loading="lazy" alt="Black and white aerial render of the tiny house on its site among trees">
+          <figcaption class="cap"><b></b>Vanvas. The house on its site, from above.</figcaption>
+        </figure>
+        <p class="about-line">Vanvas takes its name from the Sanskrit word for a life spent in the forest, and imagines a tiny, off grid house for two who want to live closer to the land and lighter on it.</p>
+      </div>
+      <div class="col">
+        <figure>
+          <img src="../assets/vamvas-render-cabin-section.jpg" width="542" height="338" loading="lazy" alt="Cut away render of the cabin interior among pines">
+          <figcaption class="cap"><b></b>Cut away section.</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/drawing-vamvas-floor-plan.jpg" width="831" height="843" loading="lazy" alt="Her floor plan of the tiny house with dimensions and plants">
+          <figcaption class="cap"><b></b>Floor plan.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="spread grid sp-c">
+      <div class="meta">
+        <h3><span class="num">6.1</span>Labyrinth</h3>
+        <dl>
+          <div><dt>Context</dt><dd>Academic Module, Group Project</dd></div>
+          <div><dt>Type</dt><dd>Form and Material Study</dd></div>
+          <div><dt>Scope</dt><dd>Interlocking Module System, MDF</dd></div>
+          <div><dt>Year</dt><dd>2024 to 2025</dd></div>
+          <div><dt>Role</dt><dd>Concept, Prototyping</dd></div>
+        </dl>
+      </div>
+      <div class="mid">
+        <figure style="max-width:451px">
+          <img src="../assets/labyrinth-aerial-modules-bw.jpg" width="451" height="263" loading="lazy" alt="Black and white photo from above of interlocking MDF modules forming a spiral">
+          <figcaption class="cap"><b></b>Labyrinth. Modules from above.</figcaption>
+        </figure>
+        <p class="about-line">Labyrinth is a study in form, built entirely from a single interlocking module cut in three millimetre MDF. Working with no glue or fixings, we explored how one repeated piece could grow into larger surfaces, testing groove after groove to see how the system would bend, rise and hold.</p>
+      </div>
+      <div class="col">
+        <figure>
+          <img src="../assets/labyrinth-final-bw-surface-1.jpg" width="346" height="266" loading="lazy" alt="Black and white photo of a doubly curved surface made of white modules">
+          <figcaption class="cap"><b></b>The final doubly curved surface.</figcaption>
+        </figure>
+        <figure style="max-width:240px">
+          <img src="../assets/labyrinth-test-doubly-curved-coil.jpg" width="240" height="188" loading="lazy" alt="Test photo of modules curling into a coil">
+          <figcaption class="cap"><b></b>Test, a coil.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="spread grid sp-c">
+      <div class="meta">
+        <h3><span class="num">6.2</span>Breathing Patterns</h3>
+        <dl>
+          <div><dt>Context</dt><dd>Academic Module, Group Project</dd></div>
+          <div><dt>Type</dt><dd>Passive Design Study</dd></div>
+          <div><dt>Scope</dt><dd>Passive Cooling, Craft Integration</dd></div>
+          <div><dt>Year</dt><dd>2025</dd></div>
+          <div><dt>Role</dt><dd>Experiments, Concept, 3D Visualization</dd></div>
+        </dl>
+      </div>
+      <div class="mid">
+        <figure>
+          <img src="../assets/breathing-render-pot-wall-pattern.jpg" width="605" height="323" loading="lazy" alt="Render of a patterned wall of clay pots in olive, red and cream">
+          <figcaption class="cap"><b></b>Breathing Patterns. The pot wall, close.</figcaption>
+        </figure>
+        <p class="about-line">Breathing Patterns explores how a market space can stay cool without machines, taking the Ahmedabad Haat as its site and the humble clay pot as its starting point.</p>
+      </div>
+      <div class="col">
+        <figure>
+          <img class="mul" src="../assets/drawing-breathing-assembly-axo.png" width="550" height="717" loading="lazy" alt="Her exploded drawing of two iron rod grids holding black mud pots">
+          <figcaption class="cap"><b></b>Assembly, two iron rod grids and black mud pots.</figcaption>
+        </figure>
+      </div>
+    </article>
+  </div>
+
+  <div class="list">
+    <table>
+      <thead><tr><th scope="col"><span class="olive">Plate</span></th><th scope="col">No.</th><th scope="col">Title</th><th scope="col">Context</th><th scope="col">Type</th><th scope="col">Scope</th><th scope="col">Year</th><th scope="col">Role</th></tr></thead>
+      <tbody>
+        <tr><td class="th"><img src="../assets/hph-render-kitchen.jpg" width="997" height="507" loading="lazy" alt="Half Past Home kitchen render"></td><td class="no">01</td><td class="ti">Half Past Home</td><td data-l="Context">Graduation Project</td><td data-l="Type">Residence</td><td data-l="Scope">Entire 4 bhk Home</td><td data-l="Year">2025 to 2026</td><td data-l="Role">Lead Designer</td></tr>
+        <tr><td class="th"><img src="../assets/karkhana-render-thread-wall-reception.jpg" width="1600" height="804" loading="lazy" alt="Karkhana reception render"></td><td class="no">02</td><td class="ti">Karkhana</td><td data-l="Context">Academic Project</td><td data-l="Type">Retail</td><td data-l="Scope">Entire Retail Store</td><td data-l="Year">2024</td><td data-l="Role">Concept, Drawings, 3D Visualization</td></tr>
+        <tr><td class="th"><img src="../assets/tanna-render-parents-bedroom.jpg" width="788" height="426" loading="lazy" alt="Tanna House bedroom render"></td><td class="no">03</td><td class="ti">Tanna House</td><td data-l="Context">Internship Project</td><td data-l="Type">Residential</td><td data-l="Scope">Layouts, Design, Details</td><td data-l="Year">2025</td><td data-l="Role">Concept, Drawings, 3D Visualization</td></tr>
+        <tr><td class="th"><img src="../assets/karnavati-render-canopy-dusk.jpg" width="449" height="602" loading="lazy" alt="Karnavati Club canopy render"></td><td class="no">04</td><td class="ti">Karnavati Club</td><td data-l="Context">Internship Project</td><td data-l="Type">Hospitality</td><td data-l="Scope">Canopy, WCs, Temple</td><td data-l="Year">2025</td><td data-l="Role">Drawings, 3D Visualization</td></tr>
+        <tr><td class="th"><img src="../assets/vamvas-render-site-aerial-bw.jpg" width="582" height="412" loading="lazy" alt="Vanvas aerial render"></td><td class="no">05</td><td class="ti">Vanvas</td><td data-l="Context">Tiny House Competition</td><td data-l="Type">Residential</td><td data-l="Scope">Layouts, Design</td><td data-l="Year">2024 to 2025</td><td data-l="Role">Concept, Drawings, 3D Visualization</td></tr>
+        <tr><td class="th"><img src="../assets/labyrinth-aerial-modules-bw.jpg" width="451" height="263" loading="lazy" alt="Labyrinth modules from above"></td><td class="no">6.1</td><td class="ti">Labyrinth</td><td data-l="Context">Academic Module, Group Project</td><td data-l="Type">Form and Material Study</td><td data-l="Scope">Interlocking Module System, MDF</td><td data-l="Year">2024 to 2025</td><td data-l="Role">Concept, Prototyping</td></tr>
+        <tr><td class="th"><img src="../assets/breathing-render-pot-wall-pattern.jpg" width="605" height="323" loading="lazy" alt="Breathing Patterns pot wall render"></td><td class="no">6.2</td><td class="ti">Breathing Patterns</td><td data-l="Context">Academic Module, Group Project</td><td data-l="Type">Passive Design Study</td><td data-l="Scope">Passive Cooling, Craft Integration</td><td data-l="Year">2025</td><td data-l="Role">Experiments, Concept, 3D Visualization</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- BEYOND STUDIO -->
+<section class="sec" id="beyond">
+  <div class="wrap">
+    <header class="shead grid">
+      <h2>Beyond Studio</h2>
+      <p class="note">The sites I've worked on, and the little things I make in between.</p>
+    </header>
+
+    <div class="group grid">
+      <div class="label">
+        <h3>Site documentation</h3>
+        <p>Most of what I learned this year happened on site. These are notes from those visits, the part of the work that never makes it into a render.</p>
+      </div>
+      <figure class="g-a">
+        <img src="../assets/doc-site-ceiling-framing.jpg" width="452" height="603" loading="lazy" alt="Site photo of ceiling framing with a man on a ladder and cables on the floor">
+        <figcaption class="cap"><b></b>Framing the false ceiling, before the services disappear above it.</figcaption>
+      </figure>
+      <figure class="g-b">
+        <img src="../assets/fieldnotes-site-1-lime-plaster.jpg" width="343" height="459" loading="lazy" alt="Site photo of workers at a brick stack beside a hand plastered wall">
+        <figcaption class="cap"><b></b>Lime plaster worked onto the wall by hand.</figcaption>
+      </figure>
+      <figure class="g-c">
+        <img src="../assets/fieldnotes-site-3-wardrobe-carcass.jpg" width="344" height="459" loading="lazy" alt="Site photo of a wardrobe carcass before shutters and veneer">
+        <figcaption class="cap"><b></b>The wardrobe carcass going in, before shutters and veneer.</figcaption>
+      </figure>
+    </div>
+
+    <div class="group grid">
+      <div class="label">
+        <h3>Material and form explorations</h3>
+        <p>A prototype from one of my academic projects, made in collaboration with local artisans.</p>
+      </div>
+      <figure class="g-a">
+        <img src="../assets/make-clay-pot-prototype.jpg" width="462" height="656" loading="lazy" alt="Four clay pots held in an iron frame against a sunlit wall">
+        <figcaption class="cap"><b></b>Clay pots in an iron frame. Prototype.</figcaption>
+      </figure>
+      <figure class="g-b">
+        <div class="pair">
+          <img src="../assets/breathing-test-red-clay-pot.jpg" width="168" height="307" loading="lazy" alt="A red clay pot in an open ended test box">
+          <img src="../assets/breathing-test-black-mud-multani.jpg" width="165" height="308" loading="lazy" alt="A black mud and Multani mitti pot in a test box">
+        </div>
+        <figcaption class="cap"><b></b>Pot tests. Red clay, then black mud with Multani mitti.</figcaption>
+      </figure>
+      <figure class="g-c" style="max-width:240px">
+        <img src="../assets/labyrinth-test-zigzag-modules.jpg" width="240" height="188" loading="lazy" alt="Yellow rectangular modules forming a zigzag on a black backdrop">
+        <figcaption class="cap"><b></b>Module test, a zigzag.</figcaption>
+      </figure>
+    </div>
+
+    <div class="group grid">
+      <div class="label">
+        <h3>Junk journal, crochet, paint</h3>
+        <p>I love creating and pouring my brain out in different forms of art.</p>
+      </div>
+      <figure class="g-a">
+        <img src="../assets/make-junk-journal-september.jpg" width="362" height="544" loading="lazy" alt="A junk journal spread with a September page, in black and white">
+        <figcaption class="cap"><b></b>Junk journal. September.</figcaption>
+      </figure>
+      <figure class="g-b">
+        <img src="../assets/make-painted-plate.jpg" width="294" height="390" loading="lazy" alt="A hand painted scalloped plate among brushes and paints">
+        <figcaption class="cap"><b></b>Painted plate.</figcaption>
+      </figure>
+      <figure class="g-c" style="max-width:250px">
+        <img src="../assets/make-crochet-turtle.jpg" width="250" height="250" loading="lazy" alt="A small crochet turtle held over a plant">
+        <figcaption class="cap"><b></b>Crochet turtle.</figcaption>
+      </figure>
+    </div>
+
+    <div class="group grid">
+      <div class="label">
+        <h3>Sketching</h3>
+        <p class="hand">my silly little sketching</p>
+      </div>
+      <figure class="g-wide">
+        <img src="../assets/old-cover-portfolio-mockup.jpg" width="1508" height="1062" loading="lazy" alt="The cover of her 2025 portfolio, olive brush lettering with small sketches of chairs">
+        <figcaption class="cap"><b></b>Portfolio 2025, cover. Brush lettering and sketches.</figcaption>
+      </figure>
+      <figure class="g-c">
+        <img class="mul" src="../assets/old-sketch-cocoon-living.png" width="398" height="348" loading="lazy" alt="Her line sketch of a living room with a sofa, a plant, a lamp and a coffee table">
+        <figcaption class="cap"><b></b>Cocoon, living room. Line sketch.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- gallery strip -->
+  <div class="strip-sec">
+    <div class="wrap">
+      <div class="grid intro">
+        <h3>Places and exhibits</h3>
+        <p>Always up and about the art &amp; design exhibits in the city. My travel itinerary is basically design &amp; arts and crafts hopping, with fun food.</p>
+        <p class="data olive hint">Scroll sideways.</p>
+      </div>
+    </div>
+    <div class="rail" tabindex="0" role="region" aria-label="Places and exhibits she has visited and documented">
+      <figure><img src="../assets/doc-travel-gallery-window.jpg" width="523" height="706" loading="lazy" alt="A gallery wall of archive photographs beside a tall green window"><figcaption class="cap"><b></b>Travel. Gallery window.</figcaption></figure>
+      <figure><img src="../assets/doc-travel-museum-chair-niche.jpg" width="538" height="359" loading="lazy" alt="A museum niche showing a timber chair"><figcaption class="cap"><b></b>Travel. A chair in a museum niche.</figcaption></figure>
+      <figure><img src="../assets/doc-exhibit-lamp-pedestals.jpg" width="274" height="409" loading="lazy" alt="Stacked ceramic discs and a lit lamp on black pedestals"><figcaption class="cap"><b></b>Exhibit. Lamp and pedestals.</figcaption></figure>
+      <figure><img src="../assets/doc-travel-yellow-doorway.jpg" width="368" height="495" loading="lazy" alt="A glowing yellow and black doorway under a patterned ceiling"><figcaption class="cap"><b></b>Travel. Yellow doorway.</figcaption></figure>
+      <figure><img src="../assets/doc-home-four-poster-bed.jpg" width="357" height="475" loading="lazy" alt="A four poster bed with fluted curtains and a breakfast tray"><figcaption class="cap"><b></b>Site visit. Four poster bed.</figcaption></figure>
+      <figure><img src="../assets/doc-pattern-blue-floral.jpg" width="381" height="369" loading="lazy" alt="A blue and cream painted floral pattern"><figcaption class="cap"><b></b>Travel. Painted floral wall.</figcaption></figure>
+      <figure><img src="../assets/doc-travel-inlay-arch-pavilion.jpg" width="371" height="494" loading="lazy" alt="An inlaid arch pavilion with a glowing platform"><figcaption class="cap"><b></b>Travel. Inlaid arch.</figcaption></figure>
+      <figure><img src="../assets/doc-site-green-cabinet-shell.jpg" width="445" height="332" loading="lazy" alt="A bare room with green cabinets under a metal ceiling grid"><figcaption class="cap"><b></b>Site. Green cabinets, bare shell.</figcaption></figure>
+      <figure><img src="../assets/doc-home-jhula-blue-door.jpg" width="400" height="600" loading="lazy" alt="A heritage home with a wooden swing, a turquoise door and a wall of blue plates"><figcaption class="cap"><b></b>Site visit. Swing and blue door.</figcaption></figure>
+      <figure><img src="../assets/doc-travel-surfboards.jpg" width="323" height="485" loading="lazy" alt="Colourful surfboards under a thatched shade"><figcaption class="cap"><b></b>Travel. Surfboards.</figcaption></figure>
+      <figure><img src="../assets/doc-home-living-room-tv.jpg" width="329" height="462" loading="lazy" alt="A warm living room with plants, cane chairs and rugs"><figcaption class="cap"><b></b>Site visit. Living room.</figcaption></figure>
+      <figure><img src="../assets/doc-travel-moonlit-sketchbook.jpg" width="324" height="485" loading="lazy" alt="A sketchbook held up against a moonlit brick wall"><figcaption class="cap"><b></b>Travel. Sketchbook by moonlight.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- IDEAS -->
+<section class="sec wrap ideas" id="ideas">
+  <header class="shead grid">
+    <h2>Ideas</h2>
+    <p class="note">A visual spread thru my mind.</p>
+  </header>
+  <div class="grid">
+    <div class="paper shadow">
+      <p class="hand hd2">things I wanna work on in the near future or whatever?</p>
+      <div class="req">
+        <span class="n">1</span>
+        <h3>Exploring art x design</h3>
+        <span class="hand">I like visiting galleries, libraries and spending quiet time there observing.</span>
+      </div>
+      <div class="req">
+        <span class="n">2</span>
+        <h3>Volunteering and community ideas <svg width="56" height="24" viewBox="0 0 56 24" aria-hidden="true"><path class="pen grey" style="stroke-width:1.8" d="M2 14 C14 4 30 20 50 10 M42 5 L51 10 L43 17"/></svg></h3>
+        <span class="hand">Visiting and spreading awareness about local art flea and markets.</span>
+      </div>
+      <div class="req">
+        <span class="n">3</span>
+        <h3>Art weeks and experiences <svg width="56" height="24" viewBox="0 0 56 24" aria-hidden="true"><path class="pen grey" style="stroke-width:1.8" d="M2 8 C16 20 32 2 50 12 M43 5 L51 12 L41 16"/></svg></h3>
+        <span class="hand">Always up and about the art &amp; design exhibits in the city.</span>
+      </div>
+      <div class="req">
+        <span class="n">4</span>
+        <h3>My website building process</h3>
+        <span class="hand">as part of my ideas too! see what I did there?</span>
+      </div>
+    </div>
+    <div class="pins">
+      <figure class="pin p1">
+        <span class="tape"></span>
+        <img class="ph shadow" src="../assets/doc-market-artisan-bangles.jpg" width="440" height="692" loading="lazy" alt="A craftsman making bangles at a flea market stall, a cup of tea beside him">
+        <img class="star" src="../assets/sketch-star-green-alpha.png" width="511" height="531" loading="lazy" alt="Her green scribbled star">
+        <figcaption class="cap"><b></b>Ahmedabad Haat, Alembic City Flea.</figcaption>
+      </figure>
+      <figure class="pin p2">
+        <span class="tape"></span>
+        <img class="ph shadow" src="../assets/doc-exhibit-textile-display.jpg" width="274" height="409" loading="lazy" alt="Textile garments shown before a lattice screen under a skylight">
+        <figcaption class="cap"><b></b>Raw Collaborative, India Art Fair, Kanoria Centre for Arts.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec wrap out" id="contact">
+  <header class="shead grid">
+    <h2>Contact</h2>
+    <p class="note">Like a receipt you get in the end.</p>
+  </header>
+  <div class="fieldbox">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span><span class="blob b5"></span>
+    <div class="slipwrap">
+      <div class="receipt shadow">
+        <p class="data two"><span>Daizy Somaiya</span><span class="olive">Ahmedabad</span></p>
+        <div class="rule"></div>
+        <h3>Let's connect</h3>
+        <ul>
+          <li><a href="https://in.linkedin.com/in/daizysomaiya"><span>1</span><span>LinkedIn</span><span class="go">open</span></a></li>
+          <li><a href="#"><span>2</span><span>Behance</span><span class="go">open</span></a></li>
+          <li><a href="#"><span>3</span><span>Instagram</span><span class="go">open</span></a></li>
+        </ul>
+        <p class="data two" style="margin-top:16px"><span>Total</span><span>3 links</span></p>
+        <div class="rule"></div>
+        <p class="ty">thank you.</p>
+      </div>
+      <img class="note-img shadow" src="../assets/portrait-sticky-note-todo-list.jpg" width="214" height="257" loading="lazy" alt="Her lined sticky note, hand lettered: it's just me and my silly little to do list against the world.">
+    </div>
+  </div>
+  <footer class="foot data olive">
+    <span>Daizy Somaiya, selected works 2024 to 2026</span>
+    <a href="#home">Back to the top</a>
+  </footer>
+</section>
+
+</main>
+
+<script>
+(function(){
+  var proj=document.getElementById('projects');
+  proj.querySelectorAll('.switch button').forEach(function(b){
+    b.addEventListener('click',function(){
+      proj.setAttribute('data-view',b.getAttribute('data-set'));
+      proj.querySelectorAll('.switch button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    });
+  });
+  var guide=document.getElementById('guide'),play=document.getElementById('play'),st=document.getElementById('playstate');
+  play.addEventListener('click',function(){
+    var on=!guide.classList.contains('playing');
+    guide.classList.toggle('playing',on);
+    play.setAttribute('aria-pressed',on?'true':'false');
+    play.textContent=on?'Pause':'Play';
+    st.textContent=on?'Mixtape, now playing.':'Mixtape, not playing.';
+  });
+})();
+</script>
+</body>
+</html>
